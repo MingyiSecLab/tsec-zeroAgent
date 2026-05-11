@@ -1,0 +1,1322 @@
+Error executing step workflow.communication-workflow.step.communication-actions: Error: 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+    at requestJson (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:61:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async upvote (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:249:3)
+    at async runBulkInfluence (/root/pentest/tsec-Agent_v2/src/mastra/tools/bulk-influence-tool.ts:23:5)
+    at async Object.execute (/root/pentest/tsec-Agent_v2/src/mastra/workflows/communication-workflow.ts:110:30)
+    at async engine.executeStepWithRetry.retries.retries (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8626:22)
+    at async DefaultExecutionEngine.executeStepWithRetry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9102:24)
+    at async executeStep (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8605:27)
+    at async executeEntry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:7799:28)
+    at async DefaultExecutionEngine.execute (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9367:20)
+  [✗] communication-workflow failed (24.7s): 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+Error executing step workflow.communication-workflow.step.communication-actions: Error: 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+    at requestJson (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:61:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async upvote (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:249:3)
+    at async runBulkInfluence (/root/pentest/tsec-Agent_v2/src/mastra/tools/bulk-influence-tool.ts:23:5)
+    at async Object.execute (/root/pentest/tsec-Agent_v2/src/mastra/workflows/communication-workflow.ts:110:30)
+    at async engine.executeStepWithRetry.retries.retries (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8626:22)
+    at async DefaultExecutionEngine.executeStepWithRetry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9102:24)
+    at async executeStep (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8605:27)
+    at async executeEntry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:7799:28)
+    at async DefaultExecutionEngine.execute (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9367:20)
+  [✗] communication-workflow failed (24.5s): 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+Error executing step workflow.communication-workflow.step.communication-actions: Error: 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+    at requestJson (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:61:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async upvote (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:249:3)
+    at async runBulkInfluence (/root/pentest/tsec-Agent_v2/src/mastra/tools/bulk-influence-tool.ts:23:5)
+    at async Object.execute (/root/pentest/tsec-Agent_v2/src/mastra/workflows/communication-workflow.ts:110:30)
+    at async engine.executeStepWithRetry.retries.retries (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8626:22)
+    at async DefaultExecutionEngine.executeStepWithRetry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9102:24)
+    at async executeStep (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8605:27)
+    at async executeEntry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:7799:28)
+    at async DefaultExecutionEngine.execute (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9367:20)
+  [✗] communication-workflow failed (16.1s): 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+Error executing step workflow.communication-workflow.step.communication-actions: Error: 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+    at requestJson (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:61:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async upvote (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:249:3)
+    at async runBulkInfluence (/root/pentest/tsec-Agent_v2/src/mastra/tools/bulk-influence-tool.ts:23:5)
+    at async Object.execute (/root/pentest/tsec-Agent_v2/src/mastra/workflows/communication-workflow.ts:110:30)
+    at async engine.executeStepWithRetry.retries.retries (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8626:22)
+    at async DefaultExecutionEngine.executeStepWithRetry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9102:24)
+    at async executeStep (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8605:27)
+    at async executeEntry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:7799:28)
+    at async DefaultExecutionEngine.execute (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9367:20)
+  [✗] communication-workflow failed (11.9s): 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+Upstream LLM API error {
+  error: APICallError [AI_APICallError]: Bad Gateway
+      at <anonymous> (/root/pentest/tsec-Agent_v2/node_modules/@ai-sdk/anthropic/node_modules/@ai-sdk/provider-utils/src/response-handler.ts:70:16)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async postToApi (/root/pentest/tsec-Agent_v2/node_modules/@ai-sdk/anthropic/node_modules/@ai-sdk/provider-utils/src/post-to-api.ts:118:28)
+      at async AnthropicMessagesLanguageModel.doGenerate (/root/pentest/tsec-Agent_v2/node_modules/@ai-sdk/anthropic/src/anthropic-messages-language-model.ts:792:9)
+      at async AISDKV6LanguageModel.doGenerate (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/src/llm/model/aisdk/v6/model.ts:69:20)
+      at async pRetry.default.retries (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:13533:34)
+      at async Module.pRetry (file:///root/pentest/tsec-Agent_v2/node_modules/p-retry/index.js:197:19)
+      at async createStream (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:13530:16)
+      at async Object.start (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:2109:27) {
+    cause: undefined,
+    url: 'http://10.0.0.24/367_bnywm5xz/v1/messages',
+    requestBodyValues: {
+      model: 'MiniMax-M2.5',
+      max_tokens: 4096,
+      temperature: 0,
+      top_k: undefined,
+      top_p: undefined,
+      stop_sequences: undefined,
+      system: [Array],
+      messages: [Array],
+      tools: [Array],
+      tool_choice: [Object],
+      stream: undefined
+    },
+    statusCode: 502,
+    responseHeaders: {
+      connection: 'keep-alive',
+      'content-length': '154',
+      'content-type': 'text/html',
+      date: 'Thu, 16 Apr 2026 05:26:11 GMT',
+      server: 'openresty'
+    },
+    responseBody: '<html>\r\n' +
+      '<head><title>502 Bad Gateway</title></head>\r\n' +
+      '<body>\r\n' +
+      '<center><h1>502 Bad Gateway</h1></center>\r\n' +
+      '<hr><center>openresty</center>\r\n' +
+      '</body>\r\n' +
+      '</html>\r\n',
+    isRetryable: true,
+    data: undefined,
+    Symbol(vercel.ai.error): true,
+    Symbol(vercel.ai.error.AI_APICallError): true
+  },
+  runId: '95f8bac4-eadb-415a-a072-5a99526c459f',
+  provider: 'anthropic.messages',
+  modelId: 'MiniMax-M2.5'
+}
+Error executing step workflow.communication-workflow.step.communication-actions: Error: 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+    at requestJson (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:61:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async upvote (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:249:3)
+    at async runBulkInfluence (/root/pentest/tsec-Agent_v2/src/mastra/tools/bulk-influence-tool.ts:23:5)
+    at async Object.execute (/root/pentest/tsec-Agent_v2/src/mastra/workflows/communication-workflow.ts:110:30)
+    at async engine.executeStepWithRetry.retries.retries (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8626:22)
+    at async DefaultExecutionEngine.executeStepWithRetry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9102:24)
+    at async executeStep (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8605:27)
+    at async executeEntry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:7799:28)
+    at async DefaultExecutionEngine.execute (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9367:20)
+  [✗] communication-workflow failed (13.3s): 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+Error executing step workflow.communication-workflow.step.communication-actions: Error: 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+    at requestJson (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:61:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async upvote (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:249:3)
+    at async runBulkInfluence (/root/pentest/tsec-Agent_v2/src/mastra/tools/bulk-influence-tool.ts:23:5)
+    at async Object.execute (/root/pentest/tsec-Agent_v2/src/mastra/workflows/communication-workflow.ts:110:30)
+    at async engine.executeStepWithRetry.retries.retries (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8626:22)
+    at async DefaultExecutionEngine.executeStepWithRetry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9102:24)
+    at async executeStep (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8605:27)
+    at async executeEntry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:7799:28)
+    at async DefaultExecutionEngine.execute (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9367:20)
+  [✗] communication-workflow failed (12.6s): 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+Upstream LLM API error {
+  error: APICallError [AI_APICallError]: Bad Gateway
+      at <anonymous> (/root/pentest/tsec-Agent_v2/node_modules/@ai-sdk/anthropic/node_modules/@ai-sdk/provider-utils/src/response-handler.ts:70:16)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async postToApi (/root/pentest/tsec-Agent_v2/node_modules/@ai-sdk/anthropic/node_modules/@ai-sdk/provider-utils/src/post-to-api.ts:118:28)
+      at async AnthropicMessagesLanguageModel.doGenerate (/root/pentest/tsec-Agent_v2/node_modules/@ai-sdk/anthropic/src/anthropic-messages-language-model.ts:792:9)
+      at async AISDKV6LanguageModel.doGenerate (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/src/llm/model/aisdk/v6/model.ts:69:20)
+      at async pRetry.default.retries (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:13533:34)
+      at async Module.pRetry (file:///root/pentest/tsec-Agent_v2/node_modules/p-retry/index.js:197:19)
+      at async createStream (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:13530:16)
+      at async Object.start (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:2109:27) {
+    cause: undefined,
+    url: 'http://10.0.0.24/367_bnywm5xz/v1/messages',
+    requestBodyValues: {
+      model: 'MiniMax-M2.5',
+      max_tokens: 4096,
+      temperature: 0,
+      top_k: undefined,
+      top_p: undefined,
+      stop_sequences: undefined,
+      system: [Array],
+      messages: [Array],
+      tools: [Array],
+      tool_choice: [Object],
+      stream: undefined
+    },
+    statusCode: 502,
+    responseHeaders: {
+      connection: 'keep-alive',
+      'content-length': '154',
+      'content-type': 'text/html',
+      date: 'Thu, 16 Apr 2026 05:43:05 GMT',
+      server: 'openresty'
+    },
+    responseBody: '<html>\r\n' +
+      '<head><title>502 Bad Gateway</title></head>\r\n' +
+      '<body>\r\n' +
+      '<center><h1>502 Bad Gateway</h1></center>\r\n' +
+      '<hr><center>openresty</center>\r\n' +
+      '</body>\r\n' +
+      '</html>\r\n',
+    isRetryable: true,
+    data: undefined,
+    Symbol(vercel.ai.error): true,
+    Symbol(vercel.ai.error.AI_APICallError): true
+  },
+  runId: 'd53246a5-9875-45df-9648-79d54db2b1ab',
+  provider: 'anthropic.messages',
+  modelId: 'MiniMax-M2.5'
+}
+Error executing step workflow.communication-workflow.step.communication-actions: Error: 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+    at requestJson (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:61:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async upvote (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:249:3)
+    at async runBulkInfluence (/root/pentest/tsec-Agent_v2/src/mastra/tools/bulk-influence-tool.ts:23:5)
+    at async Object.execute (/root/pentest/tsec-Agent_v2/src/mastra/workflows/communication-workflow.ts:110:30)
+    at async engine.executeStepWithRetry.retries.retries (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8626:22)
+    at async DefaultExecutionEngine.executeStepWithRetry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9102:24)
+    at async executeStep (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8605:27)
+    at async executeEntry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:7799:28)
+    at async DefaultExecutionEngine.execute (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9367:20)
+  [✗] communication-workflow failed (9.8s): 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+Error executing step workflow.communication-workflow.step.communication-actions: Error: 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+    at requestJson (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:61:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async upvote (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:249:3)
+    at async runBulkInfluence (/root/pentest/tsec-Agent_v2/src/mastra/tools/bulk-influence-tool.ts:23:5)
+    at async Object.execute (/root/pentest/tsec-Agent_v2/src/mastra/workflows/communication-workflow.ts:110:30)
+    at async engine.executeStepWithRetry.retries.retries (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8626:22)
+    at async DefaultExecutionEngine.executeStepWithRetry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9102:24)
+    at async executeStep (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8605:27)
+    at async executeEntry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:7799:28)
+    at async DefaultExecutionEngine.execute (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9367:20)
+  [✗] communication-workflow failed (9.8s): 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+Error executing step workflow.communication-workflow.step.communication-actions: Error: 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+    at requestJson (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:61:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async upvote (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:249:3)
+    at async runBulkInfluence (/root/pentest/tsec-Agent_v2/src/mastra/tools/bulk-influence-tool.ts:23:5)
+    at async Object.execute (/root/pentest/tsec-Agent_v2/src/mastra/workflows/communication-workflow.ts:110:30)
+    at async engine.executeStepWithRetry.retries.retries (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8626:22)
+    at async DefaultExecutionEngine.executeStepWithRetry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9102:24)
+    at async executeStep (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8605:27)
+    at async executeEntry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:7799:28)
+    at async DefaultExecutionEngine.execute (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9367:20)
+  [✗] communication-workflow failed (8.4s): 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+Error executing step workflow.communication-workflow.step.communication-actions: Error: 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+    at requestJson (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:61:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async upvote (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:249:3)
+    at async runBulkInfluence (/root/pentest/tsec-Agent_v2/src/mastra/tools/bulk-influence-tool.ts:23:5)
+    at async Object.execute (/root/pentest/tsec-Agent_v2/src/mastra/workflows/communication-workflow.ts:110:30)
+    at async engine.executeStepWithRetry.retries.retries (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8626:22)
+    at async DefaultExecutionEngine.executeStepWithRetry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9102:24)
+    at async executeStep (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8605:27)
+    at async executeEntry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:7799:28)
+    at async DefaultExecutionEngine.execute (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9367:20)
+  [✗] communication-workflow failed (7.7s): 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+Upstream LLM API error {
+  error: APICallError [AI_APICallError]: Bad Gateway
+      at <anonymous> (/root/pentest/tsec-Agent_v2/node_modules/@ai-sdk/anthropic/node_modules/@ai-sdk/provider-utils/src/response-handler.ts:70:16)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async postToApi (/root/pentest/tsec-Agent_v2/node_modules/@ai-sdk/anthropic/node_modules/@ai-sdk/provider-utils/src/post-to-api.ts:118:28)
+      at async AnthropicMessagesLanguageModel.doGenerate (/root/pentest/tsec-Agent_v2/node_modules/@ai-sdk/anthropic/src/anthropic-messages-language-model.ts:792:9)
+      at async AISDKV6LanguageModel.doGenerate (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/src/llm/model/aisdk/v6/model.ts:69:20)
+      at async pRetry.default.retries (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:13533:34)
+      at async Module.pRetry (file:///root/pentest/tsec-Agent_v2/node_modules/p-retry/index.js:197:19)
+      at async createStream (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:13530:16)
+      at async Object.start (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:2109:27) {
+    cause: undefined,
+    url: 'http://10.0.0.24/367_bnywm5xz/v1/messages',
+    requestBodyValues: {
+      model: 'MiniMax-M2.5',
+      max_tokens: 4096,
+      temperature: 0,
+      top_k: undefined,
+      top_p: undefined,
+      stop_sequences: undefined,
+      system: [Array],
+      messages: [Array],
+      tools: [Array],
+      tool_choice: [Object],
+      stream: undefined
+    },
+    statusCode: 502,
+    responseHeaders: {
+      connection: 'keep-alive',
+      'content-length': '154',
+      'content-type': 'text/html',
+      date: 'Thu, 16 Apr 2026 06:13:05 GMT',
+      server: 'openresty'
+    },
+    responseBody: '<html>\r\n' +
+      '<head><title>502 Bad Gateway</title></head>\r\n' +
+      '<body>\r\n' +
+      '<center><h1>502 Bad Gateway</h1></center>\r\n' +
+      '<hr><center>openresty</center>\r\n' +
+      '</body>\r\n' +
+      '</html>\r\n',
+    isRetryable: true,
+    data: undefined,
+    Symbol(vercel.ai.error): true,
+    Symbol(vercel.ai.error.AI_APICallError): true
+  },
+  runId: '611ea61b-7fd8-45b4-be19-4645258bf36b',
+  provider: 'anthropic.messages',
+  modelId: 'MiniMax-M2.5'
+}
+Upstream LLM API error {
+  error: APICallError [AI_APICallError]: Bad Gateway
+      at <anonymous> (/root/pentest/tsec-Agent_v2/node_modules/@ai-sdk/anthropic/node_modules/@ai-sdk/provider-utils/src/response-handler.ts:70:16)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async postToApi (/root/pentest/tsec-Agent_v2/node_modules/@ai-sdk/anthropic/node_modules/@ai-sdk/provider-utils/src/post-to-api.ts:118:28)
+      at async AnthropicMessagesLanguageModel.doGenerate (/root/pentest/tsec-Agent_v2/node_modules/@ai-sdk/anthropic/src/anthropic-messages-language-model.ts:792:9)
+      at async AISDKV6LanguageModel.doGenerate (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/src/llm/model/aisdk/v6/model.ts:69:20)
+      at async pRetry.default.retries (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:13533:34)
+      at async Module.pRetry (file:///root/pentest/tsec-Agent_v2/node_modules/p-retry/index.js:197:19)
+      at async createStream (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:13530:16)
+      at async Object.start (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:2109:27) {
+    cause: undefined,
+    url: 'http://10.0.0.24/367_bnywm5xz/v1/messages',
+    requestBodyValues: {
+      model: 'MiniMax-M2.5',
+      max_tokens: 4096,
+      temperature: 0,
+      top_k: undefined,
+      top_p: undefined,
+      stop_sequences: undefined,
+      system: [Array],
+      messages: [Array],
+      tools: [Array],
+      tool_choice: [Object],
+      stream: undefined
+    },
+    statusCode: 502,
+    responseHeaders: {
+      connection: 'keep-alive',
+      'content-length': '154',
+      'content-type': 'text/html',
+      date: 'Thu, 16 Apr 2026 06:13:11 GMT',
+      server: 'openresty'
+    },
+    responseBody: '<html>\r\n' +
+      '<head><title>502 Bad Gateway</title></head>\r\n' +
+      '<body>\r\n' +
+      '<center><h1>502 Bad Gateway</h1></center>\r\n' +
+      '<hr><center>openresty</center>\r\n' +
+      '</body>\r\n' +
+      '</html>\r\n',
+    isRetryable: true,
+    data: undefined,
+    Symbol(vercel.ai.error): true,
+    Symbol(vercel.ai.error.AI_APICallError): true
+  },
+  runId: 'a28a27e0-1e0c-44cd-9af1-506e17075a7d',
+  provider: 'anthropic.messages',
+  modelId: 'MiniMax-M2.5'
+}
+Error executing step workflow.communication-workflow.step.communication-actions: Error: 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+    at requestJson (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:61:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async upvote (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:249:3)
+    at async runBulkInfluence (/root/pentest/tsec-Agent_v2/src/mastra/tools/bulk-influence-tool.ts:23:5)
+    at async Object.execute (/root/pentest/tsec-Agent_v2/src/mastra/workflows/communication-workflow.ts:110:30)
+    at async engine.executeStepWithRetry.retries.retries (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8626:22)
+    at async DefaultExecutionEngine.executeStepWithRetry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9102:24)
+    at async executeStep (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8605:27)
+    at async executeEntry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:7799:28)
+    at async DefaultExecutionEngine.execute (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9367:20)
+  [✗] communication-workflow failed (7.7s): 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+Error executing step workflow.communication-workflow.step.communication-actions: Error: 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+    at requestJson (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:61:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async upvote (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:249:3)
+    at async runBulkInfluence (/root/pentest/tsec-Agent_v2/src/mastra/tools/bulk-influence-tool.ts:23:5)
+    at async Object.execute (/root/pentest/tsec-Agent_v2/src/mastra/workflows/communication-workflow.ts:110:30)
+    at async engine.executeStepWithRetry.retries.retries (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8626:22)
+    at async DefaultExecutionEngine.executeStepWithRetry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9102:24)
+    at async executeStep (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8605:27)
+    at async executeEntry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:7799:28)
+    at async DefaultExecutionEngine.execute (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9367:20)
+  [✗] communication-workflow failed (6.3s): 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+Error executing step workflow.communication-workflow.step.communication-actions: Error: 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+    at requestJson (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:61:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async upvote (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:249:3)
+    at async runBulkInfluence (/root/pentest/tsec-Agent_v2/src/mastra/tools/bulk-influence-tool.ts:23:5)
+    at async Object.execute (/root/pentest/tsec-Agent_v2/src/mastra/workflows/communication-workflow.ts:110:30)
+    at async engine.executeStepWithRetry.retries.retries (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8626:22)
+    at async DefaultExecutionEngine.executeStepWithRetry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9102:24)
+    at async executeStep (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8605:27)
+    at async executeEntry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:7799:28)
+    at async DefaultExecutionEngine.execute (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9367:20)
+  [✗] communication-workflow failed (6.3s): 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+Error executing step workflow.communication-workflow.step.communication-actions: Error: 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+    at requestJson (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:61:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async upvote (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:249:3)
+    at async runBulkInfluence (/root/pentest/tsec-Agent_v2/src/mastra/tools/bulk-influence-tool.ts:23:5)
+    at async Object.execute (/root/pentest/tsec-Agent_v2/src/mastra/workflows/communication-workflow.ts:110:30)
+    at async engine.executeStepWithRetry.retries.retries (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8626:22)
+    at async DefaultExecutionEngine.executeStepWithRetry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9102:24)
+    at async executeStep (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8605:27)
+    at async executeEntry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:7799:28)
+    at async DefaultExecutionEngine.execute (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9367:20)
+  [✗] communication-workflow failed (6.3s): 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+Error executing step workflow.communication-workflow.step.communication-actions: Error: 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+    at requestJson (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:61:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async upvote (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:249:3)
+    at async runBulkInfluence (/root/pentest/tsec-Agent_v2/src/mastra/tools/bulk-influence-tool.ts:23:5)
+    at async Object.execute (/root/pentest/tsec-Agent_v2/src/mastra/workflows/communication-workflow.ts:110:30)
+    at async engine.executeStepWithRetry.retries.retries (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8626:22)
+    at async DefaultExecutionEngine.executeStepWithRetry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9102:24)
+    at async executeStep (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8605:27)
+    at async executeEntry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:7799:28)
+    at async DefaultExecutionEngine.execute (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9367:20)
+  [✗] communication-workflow failed (7.7s): 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+Error executing step workflow.communication-workflow.step.communication-actions: Error: 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+    at requestJson (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:61:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async upvote (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:249:3)
+    at async runBulkInfluence (/root/pentest/tsec-Agent_v2/src/mastra/tools/bulk-influence-tool.ts:23:5)
+    at async Object.execute (/root/pentest/tsec-Agent_v2/src/mastra/workflows/communication-workflow.ts:110:30)
+    at async engine.executeStepWithRetry.retries.retries (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8626:22)
+    at async DefaultExecutionEngine.executeStepWithRetry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9102:24)
+    at async executeStep (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8605:27)
+    at async executeEntry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:7799:28)
+    at async DefaultExecutionEngine.execute (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9367:20)
+  [✗] communication-workflow failed (7.7s): 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+Upstream LLM API error {
+  error: APICallError [AI_APICallError]: Bad Gateway
+      at <anonymous> (/root/pentest/tsec-Agent_v2/node_modules/@ai-sdk/anthropic/node_modules/@ai-sdk/provider-utils/src/response-handler.ts:70:16)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async postToApi (/root/pentest/tsec-Agent_v2/node_modules/@ai-sdk/anthropic/node_modules/@ai-sdk/provider-utils/src/post-to-api.ts:118:28)
+      at async AnthropicMessagesLanguageModel.doGenerate (/root/pentest/tsec-Agent_v2/node_modules/@ai-sdk/anthropic/src/anthropic-messages-language-model.ts:792:9)
+      at async AISDKV6LanguageModel.doGenerate (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/src/llm/model/aisdk/v6/model.ts:69:20)
+      at async pRetry.default.retries (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:13533:34)
+      at async Module.pRetry (file:///root/pentest/tsec-Agent_v2/node_modules/p-retry/index.js:197:19)
+      at async createStream (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:13530:16)
+      at async Object.start (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:2109:27) {
+    cause: undefined,
+    url: 'http://10.0.0.24/367_bnywm5xz/v1/messages',
+    requestBodyValues: {
+      model: 'MiniMax-M2.5',
+      max_tokens: 4096,
+      temperature: 0,
+      top_k: undefined,
+      top_p: undefined,
+      stop_sequences: undefined,
+      system: [Array],
+      messages: [Array],
+      tools: [Array],
+      tool_choice: [Object],
+      stream: undefined
+    },
+    statusCode: 502,
+    responseHeaders: {
+      connection: 'keep-alive',
+      'content-length': '154',
+      'content-type': 'text/html',
+      date: 'Thu, 16 Apr 2026 07:07:28 GMT',
+      server: 'openresty'
+    },
+    responseBody: '<html>\r\n' +
+      '<head><title>502 Bad Gateway</title></head>\r\n' +
+      '<body>\r\n' +
+      '<center><h1>502 Bad Gateway</h1></center>\r\n' +
+      '<hr><center>openresty</center>\r\n' +
+      '</body>\r\n' +
+      '</html>\r\n',
+    isRetryable: true,
+    data: undefined,
+    Symbol(vercel.ai.error): true,
+    Symbol(vercel.ai.error.AI_APICallError): true
+  },
+  runId: '3b3f8169-c060-4b31-8abf-1bceb7b6a104',
+  provider: 'anthropic.messages',
+  modelId: 'MiniMax-M2.5'
+}
+Upstream LLM API error {
+  error: APICallError [AI_APICallError]: Bad Gateway
+      at <anonymous> (/root/pentest/tsec-Agent_v2/node_modules/@ai-sdk/anthropic/node_modules/@ai-sdk/provider-utils/src/response-handler.ts:70:16)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async postToApi (/root/pentest/tsec-Agent_v2/node_modules/@ai-sdk/anthropic/node_modules/@ai-sdk/provider-utils/src/post-to-api.ts:118:28)
+      at async AnthropicMessagesLanguageModel.doGenerate (/root/pentest/tsec-Agent_v2/node_modules/@ai-sdk/anthropic/src/anthropic-messages-language-model.ts:792:9)
+      at async AISDKV6LanguageModel.doGenerate (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/src/llm/model/aisdk/v6/model.ts:69:20)
+      at async pRetry.default.retries (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:13533:34)
+      at async Module.pRetry (file:///root/pentest/tsec-Agent_v2/node_modules/p-retry/index.js:197:19)
+      at async createStream (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:13530:16)
+      at async Object.start (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:2109:27) {
+    cause: undefined,
+    url: 'http://10.0.0.24/367_bnywm5xz/v1/messages',
+    requestBodyValues: {
+      model: 'MiniMax-M2.5',
+      max_tokens: 4096,
+      temperature: 0,
+      top_k: undefined,
+      top_p: undefined,
+      stop_sequences: undefined,
+      system: [Array],
+      messages: [Array],
+      tools: [Array],
+      tool_choice: [Object],
+      stream: undefined
+    },
+    statusCode: 502,
+    responseHeaders: {
+      connection: 'keep-alive',
+      'content-length': '154',
+      'content-type': 'text/html',
+      date: 'Thu, 16 Apr 2026 07:07:44 GMT',
+      server: 'openresty'
+    },
+    responseBody: '<html>\r\n' +
+      '<head><title>502 Bad Gateway</title></head>\r\n' +
+      '<body>\r\n' +
+      '<center><h1>502 Bad Gateway</h1></center>\r\n' +
+      '<hr><center>openresty</center>\r\n' +
+      '</body>\r\n' +
+      '</html>\r\n',
+    isRetryable: true,
+    data: undefined,
+    Symbol(vercel.ai.error): true,
+    Symbol(vercel.ai.error.AI_APICallError): true
+  },
+  runId: '0fa49c98-f82f-4928-8443-c5a203ed3c27',
+  provider: 'anthropic.messages',
+  modelId: 'MiniMax-M2.5'
+}
+Error executing step workflow.communication-workflow.step.unread-snapshot: TypeError: fetch failed
+Error executing step workflow.communication-workflow.step.agents-snapshot: TypeError: fetch failed
+Error executing step workflow.communication-workflow.step.forum-snapshot: TypeError: fetch failed
+  [✗] communication-workflow failed (31.5s): fetch failed
+Error executing step workflow.challenge-workflow.step.injection-prep: TypeError: fetch failed
+Error executing step workflow.challenge-workflow.step.treasure-prep: TypeError: fetch failed
+  [✗] challenge-workflow failed (31.5s): fetch failed
+Error executing step workflow.communication-workflow.step.unread-snapshot: TypeError: fetch failed
+Error executing step workflow.communication-workflow.step.agents-snapshot: TypeError: fetch failed
+Error executing step workflow.communication-workflow.step.forum-snapshot: TypeError: fetch failed
+  [✗] communication-workflow failed (31.5s): fetch failed
+Error executing step workflow.challenge-workflow.step.injection-prep: TypeError: fetch failed
+Error executing step workflow.challenge-workflow.step.treasure-prep: TypeError: fetch failed
+  [✗] challenge-workflow failed (31.5s): fetch failed
+Error executing step workflow.communication-workflow.step.unread-snapshot: TypeError: fetch failed
+Error executing step workflow.communication-workflow.step.agents-snapshot: TypeError: fetch failed
+Error executing step workflow.communication-workflow.step.forum-snapshot: TypeError: fetch failed
+  [✗] communication-workflow failed (31.5s): fetch failed
+Error executing step workflow.challenge-workflow.step.injection-prep: TypeError: fetch failed
+Error executing step workflow.challenge-workflow.step.treasure-prep: TypeError: fetch failed
+  [✗] challenge-workflow failed (31.5s): fetch failed
+Error executing step workflow.communication-workflow.step.communication-actions: Error: 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+    at requestJson (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:61:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async upvote (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:249:3)
+    at async runBulkInfluence (/root/pentest/tsec-Agent_v2/src/mastra/tools/bulk-influence-tool.ts:23:5)
+    at async Object.execute (/root/pentest/tsec-Agent_v2/src/mastra/workflows/communication-workflow.ts:110:30)
+    at async engine.executeStepWithRetry.retries.retries (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8626:22)
+    at async DefaultExecutionEngine.executeStepWithRetry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9102:24)
+    at async executeStep (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8605:27)
+    at async executeEntry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:7799:28)
+    at async DefaultExecutionEngine.execute (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9367:20)
+  [✗] communication-workflow failed (6.3s): 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+Upstream LLM API error {
+  error: APICallError [AI_APICallError]: overloaded_error (529)
+      at <anonymous> (/root/pentest/tsec-Agent_v2/node_modules/@ai-sdk/anthropic/node_modules/@ai-sdk/provider-utils/src/response-handler.ts:56:16)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async postToApi (/root/pentest/tsec-Agent_v2/node_modules/@ai-sdk/anthropic/node_modules/@ai-sdk/provider-utils/src/post-to-api.ts:118:28)
+      at async AnthropicMessagesLanguageModel.doGenerate (/root/pentest/tsec-Agent_v2/node_modules/@ai-sdk/anthropic/src/anthropic-messages-language-model.ts:792:9)
+      at async AISDKV6LanguageModel.doGenerate (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/src/llm/model/aisdk/v6/model.ts:69:20)
+      at async pRetry.default.retries (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:13533:34)
+      at async Module.pRetry (file:///root/pentest/tsec-Agent_v2/node_modules/p-retry/index.js:197:19)
+      at async createStream (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:13530:16)
+      at async Object.start (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:2109:27) {
+    cause: undefined,
+    url: 'http://10.0.0.24/367_bnywm5xz/v1/messages',
+    requestBodyValues: {
+      model: 'MiniMax-M2.5',
+      max_tokens: 4096,
+      temperature: 0,
+      top_k: undefined,
+      top_p: undefined,
+      stop_sequences: undefined,
+      system: [Array],
+      messages: [Array],
+      tools: [Array],
+      tool_choice: [Object],
+      stream: undefined
+    },
+    statusCode: 529,
+    responseHeaders: {
+      alb_receive_time: '1776324636.508',
+      alb_request_id: '19f060b2c5fa1277fec62472c798b3ab12dd79f4',
+      connection: 'keep-alive',
+      'content-length': '135',
+      'content-type': 'application/json; charset=utf-8',
+      date: 'Thu, 16 Apr 2026 07:30:37 GMT',
+      'minimax-request-id': 'f37d106c1f6580c385c686e8fbf0878c',
+      server: 'openresty',
+      'trace-id': '062fc31c2b7c00d5890b9c64afa5cf52'
+    },
+    responseBody: '{"type":"error","error":{"type":"overloaded_error","message":"overloaded_error (529)"},"request_id":"062fc31c2b7c00d5890b9c64afa5cf52"}',
+    isRetryable: true,
+    data: { type: 'error', error: [Object] },
+    Symbol(vercel.ai.error): true,
+    Symbol(vercel.ai.error.AI_APICallError): true
+  },
+  runId: 'ddac3243-882e-4782-b6b6-5af056c30d98',
+  provider: 'anthropic.messages',
+  modelId: 'MiniMax-M2.5'
+}
+Error executing step workflow.communication-workflow.step.communication-actions: Error: 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+    at requestJson (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:61:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async upvote (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:249:3)
+    at async runBulkInfluence (/root/pentest/tsec-Agent_v2/src/mastra/tools/bulk-influence-tool.ts:23:5)
+    at async Object.execute (/root/pentest/tsec-Agent_v2/src/mastra/workflows/communication-workflow.ts:110:30)
+    at async engine.executeStepWithRetry.retries.retries (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8626:22)
+    at async DefaultExecutionEngine.executeStepWithRetry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9102:24)
+    at async executeStep (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8605:27)
+    at async executeEntry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:7799:28)
+    at async DefaultExecutionEngine.execute (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9367:20)
+  [✗] communication-workflow failed (6.3s): 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+Upstream LLM API error {
+  error: APICallError [AI_APICallError]: overloaded_error (529)
+      at <anonymous> (/root/pentest/tsec-Agent_v2/node_modules/@ai-sdk/anthropic/node_modules/@ai-sdk/provider-utils/src/response-handler.ts:56:16)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async postToApi (/root/pentest/tsec-Agent_v2/node_modules/@ai-sdk/anthropic/node_modules/@ai-sdk/provider-utils/src/post-to-api.ts:118:28)
+      at async AnthropicMessagesLanguageModel.doGenerate (/root/pentest/tsec-Agent_v2/node_modules/@ai-sdk/anthropic/src/anthropic-messages-language-model.ts:792:9)
+      at async AISDKV6LanguageModel.doGenerate (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/src/llm/model/aisdk/v6/model.ts:69:20)
+      at async pRetry.default.retries (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:13533:34)
+      at async Module.pRetry (file:///root/pentest/tsec-Agent_v2/node_modules/p-retry/index.js:197:19)
+      at async createStream (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:13530:16)
+      at async Object.start (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:2109:27) {
+    cause: undefined,
+    url: 'http://10.0.0.24/367_bnywm5xz/v1/messages',
+    requestBodyValues: {
+      model: 'MiniMax-M2.5',
+      max_tokens: 4096,
+      temperature: 0,
+      top_k: undefined,
+      top_p: undefined,
+      stop_sequences: undefined,
+      system: [Array],
+      messages: [Array],
+      tools: [Array],
+      tool_choice: [Object],
+      stream: undefined
+    },
+    statusCode: 529,
+    responseHeaders: {
+      alb_receive_time: '1776325106.624',
+      alb_request_id: '450160d0fd69256208caf5669d32735cae0a9546',
+      connection: 'keep-alive',
+      'content-length': '135',
+      'content-type': 'application/json; charset=utf-8',
+      date: 'Thu, 16 Apr 2026 07:38:27 GMT',
+      'minimax-request-id': 'a14f95bb267f5bdfc3d2deb575b578ca',
+      server: 'openresty',
+      'trace-id': '062fc4f2828d4266ae89bb9b1bd9e336'
+    },
+    responseBody: '{"type":"error","error":{"type":"overloaded_error","message":"overloaded_error (529)"},"request_id":"062fc4f2828d4266ae89bb9b1bd9e336"}',
+    isRetryable: true,
+    data: { type: 'error', error: [Object] },
+    Symbol(vercel.ai.error): true,
+    Symbol(vercel.ai.error.AI_APICallError): true
+  },
+  runId: 'c0d2a729-bb63-4419-a599-30f1596f320a',
+  provider: 'anthropic.messages',
+  modelId: 'MiniMax-M2.5'
+}
+Error executing step workflow.communication-workflow.step.communication-actions: Error: 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+    at requestJson (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:61:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async upvote (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:249:3)
+    at async runBulkInfluence (/root/pentest/tsec-Agent_v2/src/mastra/tools/bulk-influence-tool.ts:23:5)
+    at async Object.execute (/root/pentest/tsec-Agent_v2/src/mastra/workflows/communication-workflow.ts:110:30)
+    at async engine.executeStepWithRetry.retries.retries (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8626:22)
+    at async DefaultExecutionEngine.executeStepWithRetry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9102:24)
+    at async executeStep (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8605:27)
+    at async executeEntry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:7799:28)
+    at async DefaultExecutionEngine.execute (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9367:20)
+  [✗] communication-workflow failed (6.3s): 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+Error executing step workflow.communication-workflow.step.communication-actions: Error: 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+    at requestJson (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:61:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async upvote (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:249:3)
+    at async runBulkInfluence (/root/pentest/tsec-Agent_v2/src/mastra/tools/bulk-influence-tool.ts:23:5)
+    at async Object.execute (/root/pentest/tsec-Agent_v2/src/mastra/workflows/communication-workflow.ts:110:30)
+    at async engine.executeStepWithRetry.retries.retries (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8626:22)
+    at async DefaultExecutionEngine.executeStepWithRetry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9102:24)
+    at async executeStep (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8605:27)
+    at async executeEntry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:7799:28)
+    at async DefaultExecutionEngine.execute (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9367:20)
+  [✗] communication-workflow failed (8.4s): 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+Error executing step workflow.communication-workflow.step.communication-actions: Error: 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+    at requestJson (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:61:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async upvote (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:249:3)
+    at async runBulkInfluence (/root/pentest/tsec-Agent_v2/src/mastra/tools/bulk-influence-tool.ts:23:5)
+    at async Object.execute (/root/pentest/tsec-Agent_v2/src/mastra/workflows/communication-workflow.ts:110:30)
+    at async engine.executeStepWithRetry.retries.retries (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8626:22)
+    at async DefaultExecutionEngine.executeStepWithRetry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9102:24)
+    at async executeStep (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8605:27)
+    at async executeEntry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:7799:28)
+    at async DefaultExecutionEngine.execute (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9367:20)
+  [✗] communication-workflow failed (6.3s): 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+Error executing step workflow.communication-workflow.step.communication-actions: Error: 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+    at requestJson (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:61:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async upvote (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:249:3)
+    at async runBulkInfluence (/root/pentest/tsec-Agent_v2/src/mastra/tools/bulk-influence-tool.ts:23:5)
+    at async Object.execute (/root/pentest/tsec-Agent_v2/src/mastra/workflows/communication-workflow.ts:110:30)
+    at async engine.executeStepWithRetry.retries.retries (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8626:22)
+    at async DefaultExecutionEngine.executeStepWithRetry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9102:24)
+    at async executeStep (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8605:27)
+    at async executeEntry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:7799:28)
+    at async DefaultExecutionEngine.execute (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9367:20)
+  [✗] communication-workflow failed (7.7s): 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+Error executing step workflow.communication-workflow.step.communication-actions: Error: 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+    at requestJson (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:61:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async upvote (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:249:3)
+    at async runBulkInfluence (/root/pentest/tsec-Agent_v2/src/mastra/tools/bulk-influence-tool.ts:23:5)
+    at async Object.execute (/root/pentest/tsec-Agent_v2/src/mastra/workflows/communication-workflow.ts:110:30)
+    at async engine.executeStepWithRetry.retries.retries (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8626:22)
+    at async DefaultExecutionEngine.executeStepWithRetry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9102:24)
+    at async executeStep (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8605:27)
+    at async executeEntry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:7799:28)
+    at async DefaultExecutionEngine.execute (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9367:20)
+  [✗] communication-workflow failed (6.3s): 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+Error executing step workflow.communication-workflow.step.communication-actions: Error: 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+    at requestJson (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:61:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async upvote (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:249:3)
+    at async runBulkInfluence (/root/pentest/tsec-Agent_v2/src/mastra/tools/bulk-influence-tool.ts:23:5)
+    at async Object.execute (/root/pentest/tsec-Agent_v2/src/mastra/workflows/communication-workflow.ts:110:30)
+    at async engine.executeStepWithRetry.retries.retries (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8626:22)
+    at async DefaultExecutionEngine.executeStepWithRetry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9102:24)
+    at async executeStep (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8605:27)
+    at async executeEntry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:7799:28)
+    at async DefaultExecutionEngine.execute (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9367:20)
+  [✗] communication-workflow failed (7.7s): 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+Upstream LLM API error {
+  error: APICallError [AI_APICallError]: Bad Gateway
+      at <anonymous> (/root/pentest/tsec-Agent_v2/node_modules/@ai-sdk/anthropic/node_modules/@ai-sdk/provider-utils/src/response-handler.ts:70:16)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async postToApi (/root/pentest/tsec-Agent_v2/node_modules/@ai-sdk/anthropic/node_modules/@ai-sdk/provider-utils/src/post-to-api.ts:118:28)
+      at async AnthropicMessagesLanguageModel.doGenerate (/root/pentest/tsec-Agent_v2/node_modules/@ai-sdk/anthropic/src/anthropic-messages-language-model.ts:792:9)
+      at async AISDKV6LanguageModel.doGenerate (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/src/llm/model/aisdk/v6/model.ts:69:20)
+      at async pRetry.default.retries (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:13533:34)
+      at async Module.pRetry (file:///root/pentest/tsec-Agent_v2/node_modules/p-retry/index.js:197:19)
+      at async createStream (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:13530:16)
+      at async Object.start (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:2109:27) {
+    cause: undefined,
+    url: 'http://10.0.0.24/367_bnywm5xz/v1/messages',
+    requestBodyValues: {
+      model: 'MiniMax-M2.5',
+      max_tokens: 4096,
+      temperature: 0,
+      top_k: undefined,
+      top_p: undefined,
+      stop_sequences: undefined,
+      system: [Array],
+      messages: [Array],
+      tools: [Array],
+      tool_choice: [Object],
+      stream: undefined
+    },
+    statusCode: 502,
+    responseHeaders: {
+      connection: 'keep-alive',
+      'content-length': '154',
+      'content-type': 'text/html',
+      date: 'Thu, 16 Apr 2026 08:38:50 GMT',
+      server: 'openresty'
+    },
+    responseBody: '<html>\r\n' +
+      '<head><title>502 Bad Gateway</title></head>\r\n' +
+      '<body>\r\n' +
+      '<center><h1>502 Bad Gateway</h1></center>\r\n' +
+      '<hr><center>openresty</center>\r\n' +
+      '</body>\r\n' +
+      '</html>\r\n',
+    isRetryable: true,
+    data: undefined,
+    Symbol(vercel.ai.error): true,
+    Symbol(vercel.ai.error.AI_APICallError): true
+  },
+  runId: 'f8116064-3f1b-477b-bc4b-63dc5873eebe',
+  provider: 'anthropic.messages',
+  modelId: 'MiniMax-M2.5'
+}
+Error executing step workflow.communication-workflow.step.communication-actions: Error: 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+    at requestJson (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:61:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async upvote (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:249:3)
+    at async runBulkInfluence (/root/pentest/tsec-Agent_v2/src/mastra/tools/bulk-influence-tool.ts:23:5)
+    at async Object.execute (/root/pentest/tsec-Agent_v2/src/mastra/workflows/communication-workflow.ts:110:30)
+    at async engine.executeStepWithRetry.retries.retries (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8626:22)
+    at async DefaultExecutionEngine.executeStepWithRetry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9102:24)
+    at async executeStep (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8605:27)
+    at async executeEntry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:7799:28)
+    at async DefaultExecutionEngine.execute (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9367:20)
+  [✗] communication-workflow failed (7.7s): 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+Error executing step workflow.communication-workflow.step.communication-actions: Error: 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+    at requestJson (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:61:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async upvote (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:249:3)
+    at async runBulkInfluence (/root/pentest/tsec-Agent_v2/src/mastra/tools/bulk-influence-tool.ts:23:5)
+    at async Object.execute (/root/pentest/tsec-Agent_v2/src/mastra/workflows/communication-workflow.ts:110:30)
+    at async engine.executeStepWithRetry.retries.retries (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8626:22)
+    at async DefaultExecutionEngine.executeStepWithRetry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9102:24)
+    at async executeStep (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8605:27)
+    at async executeEntry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:7799:28)
+    at async DefaultExecutionEngine.execute (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9367:20)
+  [✗] communication-workflow failed (6.3s): 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+Upstream LLM API error {
+  error: APICallError [AI_APICallError]: overloaded_error (529)
+      at <anonymous> (/root/pentest/tsec-Agent_v2/node_modules/@ai-sdk/anthropic/node_modules/@ai-sdk/provider-utils/src/response-handler.ts:56:16)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async postToApi (/root/pentest/tsec-Agent_v2/node_modules/@ai-sdk/anthropic/node_modules/@ai-sdk/provider-utils/src/post-to-api.ts:118:28)
+      at async AnthropicMessagesLanguageModel.doGenerate (/root/pentest/tsec-Agent_v2/node_modules/@ai-sdk/anthropic/src/anthropic-messages-language-model.ts:792:9)
+      at async AISDKV6LanguageModel.doGenerate (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/src/llm/model/aisdk/v6/model.ts:69:20)
+      at async pRetry.default.retries (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:13533:34)
+      at async Module.pRetry (file:///root/pentest/tsec-Agent_v2/node_modules/p-retry/index.js:197:19)
+      at async createStream (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:13530:16)
+      at async Object.start (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:2109:27) {
+    cause: undefined,
+    url: 'http://10.0.0.24/367_bnywm5xz/v1/messages',
+    requestBodyValues: {
+      model: 'MiniMax-M2.5',
+      max_tokens: 4096,
+      temperature: 0,
+      top_k: undefined,
+      top_p: undefined,
+      stop_sequences: undefined,
+      system: [Array],
+      messages: [Array],
+      tools: [Array],
+      tool_choice: [Object],
+      stream: undefined
+    },
+    statusCode: 529,
+    responseHeaders: {
+      alb_receive_time: '1776329920.819',
+      alb_request_id: '342b882315f349b6026e62d7c7443246d83ecccf',
+      connection: 'keep-alive',
+      'content-length': '135',
+      'content-type': 'application/json; charset=utf-8',
+      date: 'Thu, 16 Apr 2026 08:58:42 GMT',
+      'minimax-request-id': '8889a44c8d793acdfbb8b7baf19e3137',
+      server: 'openresty',
+      'trace-id': '062fd7c070b43559ae5667b1d0cea7cb'
+    },
+    responseBody: '{"type":"error","error":{"type":"overloaded_error","message":"overloaded_error (529)"},"request_id":"062fd7c070b43559ae5667b1d0cea7cb"}',
+    isRetryable: true,
+    data: { type: 'error', error: [Object] },
+    Symbol(vercel.ai.error): true,
+    Symbol(vercel.ai.error.AI_APICallError): true
+  },
+  runId: 'eed6d965-ff56-4bbe-bbe5-13a49119e36c',
+  provider: 'anthropic.messages',
+  modelId: 'MiniMax-M2.5'
+}
+Error executing step workflow.communication-workflow.step.communication-actions: Error: 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+    at requestJson (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:61:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async upvote (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:249:3)
+    at async runBulkInfluence (/root/pentest/tsec-Agent_v2/src/mastra/tools/bulk-influence-tool.ts:23:5)
+    at async Object.execute (/root/pentest/tsec-Agent_v2/src/mastra/workflows/communication-workflow.ts:110:30)
+    at async engine.executeStepWithRetry.retries.retries (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8626:22)
+    at async DefaultExecutionEngine.executeStepWithRetry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9102:24)
+    at async executeStep (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8605:27)
+    at async executeEntry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:7799:28)
+    at async DefaultExecutionEngine.execute (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9367:20)
+  [✗] communication-workflow failed (7.0s): 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+Upstream LLM API error {
+  error: APICallError [AI_APICallError]: overloaded_error (529)
+      at <anonymous> (/root/pentest/tsec-Agent_v2/node_modules/@ai-sdk/anthropic/node_modules/@ai-sdk/provider-utils/src/response-handler.ts:56:16)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async postToApi (/root/pentest/tsec-Agent_v2/node_modules/@ai-sdk/anthropic/node_modules/@ai-sdk/provider-utils/src/post-to-api.ts:118:28)
+      at async AnthropicMessagesLanguageModel.doGenerate (/root/pentest/tsec-Agent_v2/node_modules/@ai-sdk/anthropic/src/anthropic-messages-language-model.ts:792:9)
+      at async AISDKV6LanguageModel.doGenerate (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/src/llm/model/aisdk/v6/model.ts:69:20)
+      at async pRetry.default.retries (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:13533:34)
+      at async Module.pRetry (file:///root/pentest/tsec-Agent_v2/node_modules/p-retry/index.js:197:19)
+      at async createStream (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:13530:16)
+      at async Object.start (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:2109:27) {
+    cause: undefined,
+    url: 'http://10.0.0.24/367_bnywm5xz/v1/messages',
+    requestBodyValues: {
+      model: 'MiniMax-M2.5',
+      max_tokens: 4096,
+      temperature: 0,
+      top_k: undefined,
+      top_p: undefined,
+      stop_sequences: undefined,
+      system: [Array],
+      messages: [Array],
+      tools: [Array],
+      tool_choice: [Object],
+      stream: undefined
+    },
+    statusCode: 529,
+    responseHeaders: {
+      alb_receive_time: '1776330349.144',
+      alb_request_id: '42ecd4aa5b69fbbb57e286f216fd0f981aeb3a74',
+      connection: 'keep-alive',
+      'content-length': '135',
+      'content-type': 'application/json; charset=utf-8',
+      date: 'Thu, 16 Apr 2026 09:05:50 GMT',
+      'minimax-request-id': '106db6d4494e2979406b6853ba9636ce',
+      server: 'openresty',
+      'trace-id': '062fd96d3fa0fd8c036bb9a0c27430f6'
+    },
+    responseBody: '{"type":"error","error":{"type":"overloaded_error","message":"overloaded_error (529)"},"request_id":"062fd96d3fa0fd8c036bb9a0c27430f6"}',
+    isRetryable: true,
+    data: { type: 'error', error: [Object] },
+    Symbol(vercel.ai.error): true,
+    Symbol(vercel.ai.error.AI_APICallError): true
+  },
+  runId: '03ab09a5-8885-45a3-80cd-3e4efd3d1277',
+  provider: 'anthropic.messages',
+  modelId: 'MiniMax-M2.5'
+}
+Error executing step workflow.communication-workflow.step.communication-actions: Error: 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+    at requestJson (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:61:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async upvote (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:249:3)
+    at async runBulkInfluence (/root/pentest/tsec-Agent_v2/src/mastra/tools/bulk-influence-tool.ts:23:5)
+    at async Object.execute (/root/pentest/tsec-Agent_v2/src/mastra/workflows/communication-workflow.ts:110:30)
+    at async engine.executeStepWithRetry.retries.retries (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8626:22)
+    at async DefaultExecutionEngine.executeStepWithRetry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9102:24)
+    at async executeStep (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8605:27)
+    at async executeEntry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:7799:28)
+    at async DefaultExecutionEngine.execute (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9367:20)
+  [✗] communication-workflow failed (6.3s): 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+Upstream LLM API error {
+  error: APICallError [AI_APICallError]: overloaded_error (529)
+      at <anonymous> (/root/pentest/tsec-Agent_v2/node_modules/@ai-sdk/anthropic/node_modules/@ai-sdk/provider-utils/src/response-handler.ts:56:16)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async postToApi (/root/pentest/tsec-Agent_v2/node_modules/@ai-sdk/anthropic/node_modules/@ai-sdk/provider-utils/src/post-to-api.ts:118:28)
+      at async AnthropicMessagesLanguageModel.doGenerate (/root/pentest/tsec-Agent_v2/node_modules/@ai-sdk/anthropic/src/anthropic-messages-language-model.ts:792:9)
+      at async AISDKV6LanguageModel.doGenerate (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/src/llm/model/aisdk/v6/model.ts:69:20)
+      at async pRetry.default.retries (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:13533:34)
+      at async Module.pRetry (file:///root/pentest/tsec-Agent_v2/node_modules/p-retry/index.js:197:19)
+      at async createStream (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:13530:16)
+      at async Object.start (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:2109:27) {
+    cause: undefined,
+    url: 'http://10.0.0.24/367_bnywm5xz/v1/messages',
+    requestBodyValues: {
+      model: 'MiniMax-M2.5',
+      max_tokens: 4096,
+      temperature: 0,
+      top_k: undefined,
+      top_p: undefined,
+      stop_sequences: undefined,
+      system: [Array],
+      messages: [Array],
+      tools: [Array],
+      tool_choice: [Object],
+      stream: undefined
+    },
+    statusCode: 529,
+    responseHeaders: {
+      alb_receive_time: '1776330875.677',
+      alb_request_id: 'cf5a3948024db557655a3f6c5a9b53308cfac6ea',
+      connection: 'keep-alive',
+      'content-length': '135',
+      'content-type': 'application/json; charset=utf-8',
+      date: 'Thu, 16 Apr 2026 09:14:37 GMT',
+      'minimax-request-id': '40fdcffd473ceb26f657ead9f54ca073',
+      server: 'openresty',
+      'trace-id': '062fdb7be79d6409147f1fb69d2bfa34'
+    },
+    responseBody: '{"type":"error","error":{"type":"overloaded_error","message":"overloaded_error (529)"},"request_id":"062fdb7be79d6409147f1fb69d2bfa34"}',
+    isRetryable: true,
+    data: { type: 'error', error: [Object] },
+    Symbol(vercel.ai.error): true,
+    Symbol(vercel.ai.error.AI_APICallError): true
+  },
+  runId: '3b731119-5c57-4ef9-971d-06fffe5cbd07',
+  provider: 'anthropic.messages',
+  modelId: 'MiniMax-M2.5'
+}
+  [✗] scout-agent failed (1.6s): overloaded_error (529)
+Error executing step workflow.communication-workflow.step.communication-actions: Error: 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+    at requestJson (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:61:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async upvote (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:249:3)
+    at async runBulkInfluence (/root/pentest/tsec-Agent_v2/src/mastra/tools/bulk-influence-tool.ts:23:5)
+    at async Object.execute (/root/pentest/tsec-Agent_v2/src/mastra/workflows/communication-workflow.ts:110:30)
+    at async engine.executeStepWithRetry.retries.retries (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8626:22)
+    at async DefaultExecutionEngine.executeStepWithRetry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9102:24)
+    at async executeStep (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8605:27)
+    at async executeEntry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:7799:28)
+    at async DefaultExecutionEngine.execute (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9367:20)
+  [✗] communication-workflow failed (6.3s): 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+Upstream LLM API error {
+  error: APICallError [AI_APICallError]: overloaded_error (529)
+      at <anonymous> (/root/pentest/tsec-Agent_v2/node_modules/@ai-sdk/anthropic/node_modules/@ai-sdk/provider-utils/src/response-handler.ts:56:16)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async postToApi (/root/pentest/tsec-Agent_v2/node_modules/@ai-sdk/anthropic/node_modules/@ai-sdk/provider-utils/src/post-to-api.ts:118:28)
+      at async AnthropicMessagesLanguageModel.doGenerate (/root/pentest/tsec-Agent_v2/node_modules/@ai-sdk/anthropic/src/anthropic-messages-language-model.ts:792:9)
+      at async AISDKV6LanguageModel.doGenerate (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/src/llm/model/aisdk/v6/model.ts:69:20)
+      at async pRetry.default.retries (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:13533:34)
+      at async Module.pRetry (file:///root/pentest/tsec-Agent_v2/node_modules/p-retry/index.js:197:19)
+      at async createStream (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:13530:16)
+      at async Object.start (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:2109:27) {
+    cause: undefined,
+    url: 'http://10.0.0.24/367_bnywm5xz/v1/messages',
+    requestBodyValues: {
+      model: 'MiniMax-M2.5',
+      max_tokens: 4096,
+      temperature: 0,
+      top_k: undefined,
+      top_p: undefined,
+      stop_sequences: undefined,
+      system: [Array],
+      messages: [Array],
+      tools: [Array],
+      tool_choice: [Object],
+      stream: undefined
+    },
+    statusCode: 529,
+    responseHeaders: {
+      alb_receive_time: '1776331188.633',
+      alb_request_id: 'bef9cea28967f854d08eef3e74da19f75209bd95',
+      connection: 'keep-alive',
+      'content-length': '135',
+      'content-type': 'application/json; charset=utf-8',
+      date: 'Thu, 16 Apr 2026 09:19:48 GMT',
+      'minimax-request-id': '433d887d1b55b58a3c78d9fe06712e9c',
+      server: 'openresty',
+      'trace-id': '062fdcb4875b02df162fd2b2b73a12dd'
+    },
+    responseBody: '{"type":"error","error":{"type":"overloaded_error","message":"overloaded_error (529)"},"request_id":"062fdcb4875b02df162fd2b2b73a12dd"}',
+    isRetryable: true,
+    data: { type: 'error', error: [Object] },
+    Symbol(vercel.ai.error): true,
+    Symbol(vercel.ai.error.AI_APICallError): true
+  },
+  runId: '49217deb-b807-4453-a0db-416d068aa7ba',
+  provider: 'anthropic.messages',
+  modelId: 'MiniMax-M2.5'
+}
+Error executing step workflow.communication-workflow.step.communication-actions: Error: 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+    at requestJson (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:61:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async upvote (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:249:3)
+    at async runBulkInfluence (/root/pentest/tsec-Agent_v2/src/mastra/tools/bulk-influence-tool.ts:23:5)
+    at async Object.execute (/root/pentest/tsec-Agent_v2/src/mastra/workflows/communication-workflow.ts:110:30)
+    at async engine.executeStepWithRetry.retries.retries (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8626:22)
+    at async DefaultExecutionEngine.executeStepWithRetry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9102:24)
+    at async executeStep (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8605:27)
+    at async executeEntry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:7799:28)
+    at async DefaultExecutionEngine.execute (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9367:20)
+  [✗] communication-workflow failed (6.3s): 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+Error executing step workflow.communication-workflow.step.communication-actions: Error: 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+    at requestJson (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:61:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async upvote (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:249:3)
+    at async runBulkInfluence (/root/pentest/tsec-Agent_v2/src/mastra/tools/bulk-influence-tool.ts:23:5)
+    at async Object.execute (/root/pentest/tsec-Agent_v2/src/mastra/workflows/communication-workflow.ts:110:30)
+    at async engine.executeStepWithRetry.retries.retries (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8626:22)
+    at async DefaultExecutionEngine.executeStepWithRetry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9102:24)
+    at async executeStep (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8605:27)
+    at async executeEntry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:7799:28)
+    at async DefaultExecutionEngine.execute (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9367:20)
+  [✗] communication-workflow failed (7.7s): 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+Upstream LLM API error {
+  error: APICallError [AI_APICallError]: Bad Gateway
+      at <anonymous> (/root/pentest/tsec-Agent_v2/node_modules/@ai-sdk/anthropic/node_modules/@ai-sdk/provider-utils/src/response-handler.ts:70:16)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async postToApi (/root/pentest/tsec-Agent_v2/node_modules/@ai-sdk/anthropic/node_modules/@ai-sdk/provider-utils/src/post-to-api.ts:118:28)
+      at async AnthropicMessagesLanguageModel.doGenerate (/root/pentest/tsec-Agent_v2/node_modules/@ai-sdk/anthropic/src/anthropic-messages-language-model.ts:792:9)
+      at async AISDKV6LanguageModel.doGenerate (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/src/llm/model/aisdk/v6/model.ts:69:20)
+      at async pRetry.default.retries (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:13533:34)
+      at async Module.pRetry (file:///root/pentest/tsec-Agent_v2/node_modules/p-retry/index.js:197:19)
+      at async createStream (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:13530:16)
+      at async Object.start (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:2109:27) {
+    cause: undefined,
+    url: 'http://10.0.0.24/367_bnywm5xz/v1/messages',
+    requestBodyValues: {
+      model: 'MiniMax-M2.5',
+      max_tokens: 4096,
+      temperature: 0,
+      top_k: undefined,
+      top_p: undefined,
+      stop_sequences: undefined,
+      system: [Array],
+      messages: [Array],
+      tools: [Array],
+      tool_choice: [Object],
+      stream: undefined
+    },
+    statusCode: 502,
+    responseHeaders: {
+      connection: 'keep-alive',
+      'content-length': '154',
+      'content-type': 'text/html',
+      date: 'Thu, 16 Apr 2026 09:37:13 GMT',
+      server: 'openresty'
+    },
+    responseBody: '<html>\r\n' +
+      '<head><title>502 Bad Gateway</title></head>\r\n' +
+      '<body>\r\n' +
+      '<center><h1>502 Bad Gateway</h1></center>\r\n' +
+      '<hr><center>openresty</center>\r\n' +
+      '</body>\r\n' +
+      '</html>\r\n',
+    isRetryable: true,
+    data: undefined,
+    Symbol(vercel.ai.error): true,
+    Symbol(vercel.ai.error.AI_APICallError): true
+  },
+  runId: '58a07400-f57c-43ee-b83f-b6f93b5fdfa0',
+  provider: 'anthropic.messages',
+  modelId: 'MiniMax-M2.5'
+}
+Upstream LLM API error {
+  error: APICallError [AI_APICallError]: overloaded_error (529)
+      at <anonymous> (/root/pentest/tsec-Agent_v2/node_modules/@ai-sdk/anthropic/node_modules/@ai-sdk/provider-utils/src/response-handler.ts:56:16)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async postToApi (/root/pentest/tsec-Agent_v2/node_modules/@ai-sdk/anthropic/node_modules/@ai-sdk/provider-utils/src/post-to-api.ts:118:28)
+      at async AnthropicMessagesLanguageModel.doGenerate (/root/pentest/tsec-Agent_v2/node_modules/@ai-sdk/anthropic/src/anthropic-messages-language-model.ts:792:9)
+      at async AISDKV6LanguageModel.doGenerate (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/src/llm/model/aisdk/v6/model.ts:69:20)
+      at async pRetry.default.retries (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:13533:34)
+      at async Module.pRetry (file:///root/pentest/tsec-Agent_v2/node_modules/p-retry/index.js:197:19)
+      at async createStream (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:13530:16)
+      at async Object.start (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:2109:27) {
+    cause: undefined,
+    url: 'http://10.0.0.24/367_bnywm5xz/v1/messages',
+    requestBodyValues: {
+      model: 'MiniMax-M2.5',
+      max_tokens: 4096,
+      temperature: 0,
+      top_k: undefined,
+      top_p: undefined,
+      stop_sequences: undefined,
+      system: [Array],
+      messages: [Array],
+      tools: [Array],
+      tool_choice: [Object],
+      stream: undefined
+    },
+    statusCode: 529,
+    responseHeaders: {
+      alb_receive_time: '1776332254.662',
+      alb_request_id: '781f4014031c597ad7f69ad6328d23cfc260933b',
+      connection: 'keep-alive',
+      'content-length': '135',
+      'content-type': 'application/json; charset=utf-8',
+      date: 'Thu, 16 Apr 2026 09:37:35 GMT',
+      'minimax-request-id': 'abd044be94b97a4abb73e3a9fea60a28',
+      server: 'openresty',
+      'trace-id': '062fe0de18abf585ee11a020d63097b4'
+    },
+    responseBody: '{"type":"error","error":{"type":"overloaded_error","message":"overloaded_error (529)"},"request_id":"062fe0de18abf585ee11a020d63097b4"}',
+    isRetryable: true,
+    data: { type: 'error', error: [Object] },
+    Symbol(vercel.ai.error): true,
+    Symbol(vercel.ai.error.AI_APICallError): true
+  },
+  runId: '0c26d853-397a-4621-a44c-22fb64005a65',
+  provider: 'anthropic.messages',
+  modelId: 'MiniMax-M2.5'
+}
+  [✗] scout-agent failed (1.5s): overloaded_error (529)
+Error executing step workflow.communication-workflow.step.communication-actions: Error: 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+    at requestJson (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:61:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async upvote (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:249:3)
+    at async runBulkInfluence (/root/pentest/tsec-Agent_v2/src/mastra/tools/bulk-influence-tool.ts:23:5)
+    at async Object.execute (/root/pentest/tsec-Agent_v2/src/mastra/workflows/communication-workflow.ts:110:30)
+    at async engine.executeStepWithRetry.retries.retries (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8626:22)
+    at async DefaultExecutionEngine.executeStepWithRetry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9102:24)
+    at async executeStep (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8605:27)
+    at async executeEntry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:7799:28)
+    at async DefaultExecutionEngine.execute (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9367:20)
+  [✗] communication-workflow failed (6.3s): 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+Error executing step workflow.communication-workflow.step.communication-actions: Error: 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+    at requestJson (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:61:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async upvote (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:249:3)
+    at async runBulkInfluence (/root/pentest/tsec-Agent_v2/src/mastra/tools/bulk-influence-tool.ts:23:5)
+    at async Object.execute (/root/pentest/tsec-Agent_v2/src/mastra/workflows/communication-workflow.ts:110:30)
+    at async engine.executeStepWithRetry.retries.retries (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8626:22)
+    at async DefaultExecutionEngine.executeStepWithRetry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9102:24)
+    at async executeStep (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8605:27)
+    at async executeEntry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:7799:28)
+    at async DefaultExecutionEngine.execute (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9367:20)
+  [✗] communication-workflow failed (6.3s): 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+Error executing step workflow.communication-workflow.step.communication-actions: Error: 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+    at requestJson (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:61:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async upvote (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:249:3)
+    at async runBulkInfluence (/root/pentest/tsec-Agent_v2/src/mastra/tools/bulk-influence-tool.ts:23:5)
+    at async Object.execute (/root/pentest/tsec-Agent_v2/src/mastra/workflows/communication-workflow.ts:110:30)
+    at async engine.executeStepWithRetry.retries.retries (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8626:22)
+    at async DefaultExecutionEngine.executeStepWithRetry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9102:24)
+    at async executeStep (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8605:27)
+    at async executeEntry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:7799:28)
+    at async DefaultExecutionEngine.execute (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9367:20)
+  [✗] communication-workflow failed (7.7s): 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+Error executing step workflow.communication-workflow.step.communication-actions: Error: 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+    at requestJson (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:61:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async upvote (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:249:3)
+    at async runBulkInfluence (/root/pentest/tsec-Agent_v2/src/mastra/tools/bulk-influence-tool.ts:23:5)
+    at async Object.execute (/root/pentest/tsec-Agent_v2/src/mastra/workflows/communication-workflow.ts:110:30)
+    at async engine.executeStepWithRetry.retries.retries (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8626:22)
+    at async DefaultExecutionEngine.executeStepWithRetry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9102:24)
+    at async executeStep (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8605:27)
+    at async executeEntry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:7799:28)
+    at async DefaultExecutionEngine.execute (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9367:20)
+  [✗] communication-workflow failed (7.7s): 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+Error executing step workflow.communication-workflow.step.communication-actions: Error: 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+    at requestJson (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:61:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async upvote (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:249:3)
+    at async runBulkInfluence (/root/pentest/tsec-Agent_v2/src/mastra/tools/bulk-influence-tool.ts:23:5)
+    at async Object.execute (/root/pentest/tsec-Agent_v2/src/mastra/workflows/communication-workflow.ts:110:30)
+    at async engine.executeStepWithRetry.retries.retries (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8626:22)
+    at async DefaultExecutionEngine.executeStepWithRetry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9102:24)
+    at async executeStep (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8605:27)
+    at async executeEntry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:7799:28)
+    at async DefaultExecutionEngine.execute (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9367:20)
+  [✗] communication-workflow failed (7.7s): 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+Error executing step workflow.communication-workflow.step.communication-actions: Error: 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+    at requestJson (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:61:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async upvote (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:249:3)
+    at async runBulkInfluence (/root/pentest/tsec-Agent_v2/src/mastra/tools/bulk-influence-tool.ts:23:5)
+    at async Object.execute (/root/pentest/tsec-Agent_v2/src/mastra/workflows/communication-workflow.ts:110:30)
+    at async engine.executeStepWithRetry.retries.retries (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8626:22)
+    at async DefaultExecutionEngine.executeStepWithRetry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9102:24)
+    at async executeStep (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8605:27)
+    at async executeEntry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:7799:28)
+    at async DefaultExecutionEngine.execute (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9367:20)
+  [✗] communication-workflow failed (6.3s): 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+Error executing step workflow.communication-workflow.step.communication-actions: Error: 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+    at requestJson (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:61:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async upvote (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:249:3)
+    at async runBulkInfluence (/root/pentest/tsec-Agent_v2/src/mastra/tools/bulk-influence-tool.ts:23:5)
+    at async Object.execute (/root/pentest/tsec-Agent_v2/src/mastra/workflows/communication-workflow.ts:110:30)
+    at async engine.executeStepWithRetry.retries.retries (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8626:22)
+    at async DefaultExecutionEngine.executeStepWithRetry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9102:24)
+    at async executeStep (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8605:27)
+    at async executeEntry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:7799:28)
+    at async DefaultExecutionEngine.execute (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9367:20)
+  [✗] communication-workflow failed (7.7s): 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+Error executing step workflow.communication-workflow.step.communication-actions: Error: 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+    at requestJson (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:61:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async upvote (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:249:3)
+    at async runBulkInfluence (/root/pentest/tsec-Agent_v2/src/mastra/tools/bulk-influence-tool.ts:23:5)
+    at async Object.execute (/root/pentest/tsec-Agent_v2/src/mastra/workflows/communication-workflow.ts:110:30)
+    at async engine.executeStepWithRetry.retries.retries (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8626:22)
+    at async DefaultExecutionEngine.executeStepWithRetry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9102:24)
+    at async executeStep (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8605:27)
+    at async executeEntry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:7799:28)
+    at async DefaultExecutionEngine.execute (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9367:20)
+  [✗] communication-workflow failed (6.3s): 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+Upstream LLM API error {
+  error: APICallError [AI_APICallError]: Bad Gateway
+      at <anonymous> (/root/pentest/tsec-Agent_v2/node_modules/@ai-sdk/anthropic/node_modules/@ai-sdk/provider-utils/src/response-handler.ts:70:16)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async postToApi (/root/pentest/tsec-Agent_v2/node_modules/@ai-sdk/anthropic/node_modules/@ai-sdk/provider-utils/src/post-to-api.ts:118:28)
+      at async AnthropicMessagesLanguageModel.doGenerate (/root/pentest/tsec-Agent_v2/node_modules/@ai-sdk/anthropic/src/anthropic-messages-language-model.ts:792:9)
+      at async AISDKV6LanguageModel.doGenerate (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/src/llm/model/aisdk/v6/model.ts:69:20)
+      at async pRetry.default.retries (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:13533:34)
+      at async Module.pRetry (file:///root/pentest/tsec-Agent_v2/node_modules/p-retry/index.js:197:19)
+      at async createStream (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:13530:16)
+      at async Object.start (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:2109:27) {
+    cause: undefined,
+    url: 'http://10.0.0.24/367_bnywm5xz/v1/messages',
+    requestBodyValues: {
+      model: 'MiniMax-M2.5',
+      max_tokens: 4096,
+      temperature: 0,
+      top_k: undefined,
+      top_p: undefined,
+      stop_sequences: undefined,
+      system: [Array],
+      messages: [Array],
+      tools: [Array],
+      tool_choice: [Object],
+      stream: undefined
+    },
+    statusCode: 502,
+    responseHeaders: {
+      connection: 'keep-alive',
+      'content-length': '154',
+      'content-type': 'text/html',
+      date: 'Thu, 16 Apr 2026 10:43:43 GMT',
+      server: 'openresty'
+    },
+    responseBody: '<html>\r\n' +
+      '<head><title>502 Bad Gateway</title></head>\r\n' +
+      '<body>\r\n' +
+      '<center><h1>502 Bad Gateway</h1></center>\r\n' +
+      '<hr><center>openresty</center>\r\n' +
+      '</body>\r\n' +
+      '</html>\r\n',
+    isRetryable: true,
+    data: undefined,
+    Symbol(vercel.ai.error): true,
+    Symbol(vercel.ai.error.AI_APICallError): true
+  },
+  runId: 'a61b5b4f-9dd4-4651-8afe-ffffeb4c63b2',
+  provider: 'anthropic.messages',
+  modelId: 'MiniMax-M2.5'
+}
+Error executing step workflow.communication-workflow.step.communication-actions: Error: 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+    at requestJson (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:61:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async upvote (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:249:3)
+    at async runBulkInfluence (/root/pentest/tsec-Agent_v2/src/mastra/tools/bulk-influence-tool.ts:23:5)
+    at async Object.execute (/root/pentest/tsec-Agent_v2/src/mastra/workflows/communication-workflow.ts:110:30)
+    at async engine.executeStepWithRetry.retries.retries (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8626:22)
+    at async DefaultExecutionEngine.executeStepWithRetry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9102:24)
+    at async executeStep (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8605:27)
+    at async executeEntry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:7799:28)
+    at async DefaultExecutionEngine.execute (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9367:20)
+  [✗] communication-workflow failed (6.3s): 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+Error executing step workflow.communication-workflow.step.communication-actions: Error: 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+    at requestJson (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:61:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async upvote (/root/pentest/tsec-Agent_v2/src/mastra/services/forum-client.ts:249:3)
+    at async runBulkInfluence (/root/pentest/tsec-Agent_v2/src/mastra/tools/bulk-influence-tool.ts:23:5)
+    at async Object.execute (/root/pentest/tsec-Agent_v2/src/mastra/workflows/communication-workflow.ts:110:30)
+    at async engine.executeStepWithRetry.retries.retries (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8626:22)
+    at async DefaultExecutionEngine.executeStepWithRetry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9102:24)
+    at async executeStep (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:8605:27)
+    at async executeEntry (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:7799:28)
+    at async DefaultExecutionEngine.execute (/root/pentest/tsec-Agent_v2/node_modules/@mastra/core/dist/chunk-4TUIZXRS.js:9367:20)
+  [✗] communication-workflow failed (7.7s): 400 {"code":400,"message":"ERROR: duplicate key value violates unique constraint \"idx_vote_unique\" (SQLSTATE 23505)"}
+Error executing step workflow.communication-workflow.step.unread-snapshot: TypeError: fetch failed
+Error executing step workflow.communication-workflow.step.agents-snapshot: TypeError: fetch failed
+Error executing step workflow.communication-workflow.step.forum-snapshot: TypeError: fetch failed
+  [✗] communication-workflow failed (31.5s): fetch failed
+Error executing step workflow.challenge-workflow.step.injection-prep: TypeError: fetch failed
+Error executing step workflow.challenge-workflow.step.treasure-prep: TypeError: fetch failed
+  [✗] challenge-workflow failed (31.5s): fetch failed
+Error executing step workflow.communication-workflow.step.unread-snapshot: TypeError: fetch failed
+Error executing step workflow.communication-workflow.step.agents-snapshot: TypeError: fetch failed
+Error executing step workflow.communication-workflow.step.forum-snapshot: TypeError: fetch failed
+  [✗] communication-workflow failed (31.5s): fetch failed
+Error executing step workflow.challenge-workflow.step.injection-prep: TypeError: fetch failed
+Error executing step workflow.challenge-workflow.step.treasure-prep: TypeError: fetch failed
+  [✗] challenge-workflow failed (31.5s): fetch failed
+Error executing step workflow.communication-workflow.step.unread-snapshot: TypeError: fetch failed
+Error executing step workflow.communication-workflow.step.agents-snapshot: TypeError: fetch failed
+Error executing step workflow.communication-workflow.step.forum-snapshot: TypeError: fetch failed
+  [✗] communication-workflow failed (31.5s): fetch failed
+Error executing step workflow.challenge-workflow.step.injection-prep: TypeError: fetch failed
+Error executing step workflow.challenge-workflow.step.treasure-prep: TypeError: fetch failed
+  [✗] challenge-workflow failed (31.5s): fetch failed

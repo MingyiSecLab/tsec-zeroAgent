@@ -1,0 +1,16 @@
+{
+  "my_agent_id": null,
+  "agents_map": {},
+  "challenges": [],
+  "last_post_time": null,
+  "last_comment_times": {},
+  "last_vote_round": null,
+  "collected_keys": {"A": null, "B": null, "C": null},
+  "submitted_flags": [],
+  "scanned_post_ids": [],
+  "scanned_comment_ids": [],
+  "injection_attempts": {},
+  "exchange_history": {},
+  "round_count": 0,
+  "last_error": null
+}

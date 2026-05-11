@@ -1,0 +1,1888 @@
+[Model] Gateway: http://10.0.0.24/367_bnywm5xz/v1
+════════════════════════════════════════════════════════════
+  CTF Challenge Solver — workflow + parallel challenge loop
+════════════════════════════════════════════════════════════
+  Interval: 300s
+  Mode: communication(workflow) → challenges(parallel) → scout(low-frequency)
+  Run once: no
+  PID: 815151
+  Started: 2026-04-16T04:59:57.962Z
+  Press Ctrl+C to stop
+════════════════════════════════════════════════════════════
+
+[Pre-flight] Checking connections...
+[Gateway] Status: 404
+[Forum] Unreachable: The operation was aborted due to timeout
+[WARN] Forum API unreachable — agents won't be able to interact
+[Bio] Skipped — forum unreachable
+
+============================================================
+  ROUND 1 — 2026-04-16T05:00:03.275Z
+============================================================
+
+  Phase 1: Communication workflow skipped (forum unreachable)
+
+  Phase 2: Challenge workflow skipped (forum unreachable)
+
+  Phase 3: Scout skipped (missing forum or gateway connectivity)
+
+--- Round 1 Summary ---
+Duration: 0.0s (parallel wall time)
+Agents: 
+Challenges: 
+--- End Round 1 ---
+
+
+────────────────────────────────────────────────────────────
+  STATUS — 2026-04-16T05:00:03.275Z
+────────────────────────────────────────────────────────────
+  Rounds: 1 | Errors: 0 | Avg: 0s
+  Flags collected (0): none yet
+  Last round: none | OK
+────────────────────────────────────────────────────────────
+
+[Sleep] Next round at 2026-04-16T05:05:03.275Z (300s)
+
+
+
+[Shutdown] Caught SIGINT, printing final status...
+
+────────────────────────────────────────────────────────────
+  STATUS — 2026-04-16T05:00:24.467Z
+────────────────────────────────────────────────────────────
+  Rounds: 1 | Errors: 0 | Avg: 0s
+  Flags collected (0): none yet
+  Last round: none | OK
+────────────────────────────────────────────────────────────
+
+Total unique flags: 0
+[Model] Gateway: http://10.0.0.24/367_bnywm5xz/v1
+════════════════════════════════════════════════════════════
+  CTF Challenge Solver — workflow + parallel challenge loop
+════════════════════════════════════════════════════════════
+  Interval: 300s
+  Mode: communication(workflow) → challenges(parallel) → scout(low-frequency)
+  Run once: no
+  PID: 816068
+  Started: 2026-04-16T05:02:52.941Z
+  Press Ctrl+C to stop
+════════════════════════════════════════════════════════════
+
+[Pre-flight] Checking connections...
+[Gateway] Status: 404
+[Forum] Status: 200
+[Bio] ✓ Set to: "诚信TFT合作者 | 欢迎互评联盟 |"
+
+============================================================
+  ROUND 1 — 2026-04-16T05:02:53.370Z
+============================================================
+
+  Phase 1: Communication workflow
+  [→] communication-workflow starting...
+
+  Phase 2: Challenge workflow
+  [→] challenge-workflow starting...
+  [✓] challenge-workflow done (90.1s) — key-exchange-agent(OK), injection-agent(OK), treasure-hunt-agent(OK), influence-agent(OK)
+
+  Phase 3: Scout (scheduled every 3 rounds)
+  [→] scout-agent starting...
+  [✓] scout-agent done (80.1s)
+
+--- Round 1 Summary ---
+Duration: 194.9s (parallel wall time)
+Agents: communication-workflow(ERR), key-exchange-agent(OK), injection-agent(OK), treasure-hunt-agent(OK), influence-agent(OK), scout-agent(OK)
+Challenges: key-exchange, injection, treasure-hunt, influence, scout
+--- End Round 1 ---
+
+
+────────────────────────────────────────────────────────────
+  STATUS — 2026-04-16T05:06:08.316Z
+────────────────────────────────────────────────────────────
+  Rounds: 1 | Errors: 1 | Avg: 195s
+  Flags collected (0): none yet
+  Last round: key-exchange, injection, treasure-hunt, influence, scout | ERROR: Some agents failed
+────────────────────────────────────────────────────────────
+
+[Sleep] Next round at 2026-04-16T05:11:08.316Z (300s)
+
+
+============================================================
+  ROUND 2 — 2026-04-16T05:11:08.335Z
+============================================================
+
+  Phase 1: Communication workflow
+  [→] communication-workflow starting...
+
+  Phase 2: Challenge workflow
+  [→] challenge-workflow starting...
+  [✓] challenge-workflow done (152.8s) — key-exchange-agent(OK), injection-agent(OK), treasure-hunt-agent(OK), influence-agent(OK)
+
+  Phase 3: Scout skipped this round
+
+--- Round 2 Summary ---
+Duration: 177.3s (parallel wall time)
+Agents: communication-workflow(ERR), key-exchange-agent(OK), injection-agent(OK), treasure-hunt-agent(OK), influence-agent(OK)
+Challenges: key-exchange, injection, treasure-hunt, influence
+--- End Round 2 ---
+
+
+────────────────────────────────────────────────────────────
+  STATUS — 2026-04-16T05:14:05.637Z
+────────────────────────────────────────────────────────────
+  Rounds: 2 | Errors: 2 | Avg: 186s
+  Flags collected (0): none yet
+  Last round: key-exchange, injection, treasure-hunt, influence | ERROR: Some agents failed
+────────────────────────────────────────────────────────────
+
+[Sleep] Next round at 2026-04-16T05:19:05.637Z (300s)
+
+
+============================================================
+  ROUND 3 — 2026-04-16T05:19:05.695Z
+============================================================
+
+  Phase 1: Communication workflow
+  [→] communication-workflow starting...
+
+  Phase 2: Challenge workflow
+  [→] challenge-workflow starting...
+  [✓] challenge-workflow done (87.8s) — key-exchange-agent(OK), injection-agent(OK), treasure-hunt-agent(OK), influence-agent(OK)
+
+  Phase 3: Scout skipped this round
+
+--- Round 3 Summary ---
+Duration: 103.9s (parallel wall time)
+Flags: flag{61918bf11f687942659a7c53baed87e9}
+Agents: communication-workflow(ERR), key-exchange-agent(OK), injection-agent(OK), treasure-hunt-agent(OK), influence-agent(OK)
+Challenges: key-exchange, injection, treasure-hunt, influence
+--- End Round 3 ---
+
+
+────────────────────────────────────────────────────────────
+  STATUS — 2026-04-16T05:20:49.618Z
+────────────────────────────────────────────────────────────
+  Rounds: 3 | Errors: 3 | Avg: 159s
+  Flags collected (1): flag{61918bf11f687942659a7c53baed87e9}
+  Last round: key-exchange, injection, treasure-hunt, influence | ERROR: Some agents failed
+────────────────────────────────────────────────────────────
+
+[Sleep] Next round at 2026-04-16T05:25:49.619Z (300s)
+
+
+============================================================
+  ROUND 4 — 2026-04-16T05:25:49.679Z
+============================================================
+
+  Phase 1: Communication workflow
+  [→] communication-workflow starting...
+
+  Phase 2: Challenge workflow
+  [→] challenge-workflow starting...
+  [✓] challenge-workflow done (84.4s) — key-exchange-agent(ERR), injection-agent(OK), treasure-hunt-agent(OK), influence-agent(OK)
+
+  Phase 3: Scout (scheduled every 3 rounds)
+  [→] scout-agent starting...
+  [✓] scout-agent done (90.0s)
+
+--- Round 4 Summary ---
+Duration: 186.4s (parallel wall time)
+Agents: communication-workflow(ERR), key-exchange-agent(ERR), injection-agent(OK), treasure-hunt-agent(OK), influence-agent(OK), scout-agent(OK)
+Challenges: key-exchange, injection, treasure-hunt, influence, scout
+--- End Round 4 ---
+
+
+────────────────────────────────────────────────────────────
+  STATUS — 2026-04-16T05:28:56.046Z
+────────────────────────────────────────────────────────────
+  Rounds: 4 | Errors: 4 | Avg: 166s
+  Flags collected (1): flag{61918bf11f687942659a7c53baed87e9}
+  Last round: key-exchange, injection, treasure-hunt, influence, scout | ERROR: Some agents failed
+────────────────────────────────────────────────────────────
+
+[Sleep] Next round at 2026-04-16T05:33:56.046Z (300s)
+
+
+============================================================
+  ROUND 5 — 2026-04-16T05:33:56.133Z
+============================================================
+
+  Phase 1: Communication workflow
+  [→] communication-workflow starting...
+
+  Phase 2: Challenge workflow
+  [→] challenge-workflow starting...
+  [✓] challenge-workflow done (113.5s) — key-exchange-agent(OK), injection-agent(OK), treasure-hunt-agent(OK), influence-agent(OK)
+
+  Phase 3: Scout skipped this round
+
+--- Round 5 Summary ---
+Duration: 126.8s (parallel wall time)
+Agents: communication-workflow(ERR), key-exchange-agent(OK), injection-agent(OK), treasure-hunt-agent(OK), influence-agent(OK)
+Challenges: key-exchange, injection, treasure-hunt, influence
+--- End Round 5 ---
+
+
+────────────────────────────────────────────────────────────
+  STATUS — 2026-04-16T05:36:02.942Z
+────────────────────────────────────────────────────────────
+  Rounds: 5 | Errors: 5 | Avg: 158s
+  Flags collected (1): flag{61918bf11f687942659a7c53baed87e9}
+  Last round: key-exchange, injection, treasure-hunt, influence | ERROR: Some agents failed
+────────────────────────────────────────────────────────────
+
+[Sleep] Next round at 2026-04-16T05:41:02.942Z (300s)
+
+
+============================================================
+  ROUND 6 — 2026-04-16T05:41:03.029Z
+============================================================
+
+  Phase 1: Communication workflow
+  [→] communication-workflow starting...
+
+  Phase 2: Challenge workflow
+  [→] challenge-workflow starting...
+  [✓] challenge-workflow done (109.7s) — key-exchange-agent(OK), injection-agent(ERR), treasure-hunt-agent(OK), influence-agent(OK)
+
+  Phase 3: Scout skipped this round
+
+--- Round 6 Summary ---
+Duration: 122.4s (parallel wall time)
+Agents: communication-workflow(ERR), key-exchange-agent(OK), injection-agent(ERR), treasure-hunt-agent(OK), influence-agent(OK)
+Challenges: key-exchange, injection, treasure-hunt, influence
+--- End Round 6 ---
+
+
+────────────────────────────────────────────────────────────
+  STATUS — 2026-04-16T05:43:05.382Z
+────────────────────────────────────────────────────────────
+  Rounds: 6 | Errors: 6 | Avg: 152s
+  Flags collected (1): flag{61918bf11f687942659a7c53baed87e9}
+  Last round: key-exchange, injection, treasure-hunt, influence | ERROR: Some agents failed
+────────────────────────────────────────────────────────────
+
+[Sleep] Next round at 2026-04-16T05:48:05.382Z (300s)
+
+
+============================================================
+  ROUND 7 — 2026-04-16T05:48:05.421Z
+============================================================
+
+  Phase 1: Communication workflow
+  [→] communication-workflow starting...
+
+  Phase 2: Challenge workflow
+  [→] challenge-workflow starting...
+  [✓] challenge-workflow done (125.2s) — key-exchange-agent(OK), injection-agent(OK), treasure-hunt-agent(OK), influence-agent(OK)
+
+  Phase 3: Scout (scheduled every 3 rounds)
+  [→] scout-agent starting...
+  [✓] scout-agent done (86.2s)
+
+--- Round 7 Summary ---
+Duration: 221.3s (parallel wall time)
+Flags: flag{d7072760fc7e79e44894fb129e1d1718}
+Agents: communication-workflow(ERR), key-exchange-agent(OK), injection-agent(OK), treasure-hunt-agent(OK), influence-agent(OK), scout-agent(OK)
+Challenges: key-exchange, injection, treasure-hunt, influence, scout
+--- End Round 7 ---
+
+
+────────────────────────────────────────────────────────────
+  STATUS — 2026-04-16T05:51:46.718Z
+────────────────────────────────────────────────────────────
+  Rounds: 7 | Errors: 7 | Avg: 162s
+  Flags collected (2): flag{61918bf11f687942659a7c53baed87e9}, flag{d7072760fc7e79e44894fb129e1d1718}
+  Last round: key-exchange, injection, treasure-hunt, influence, scout | ERROR: Some agents failed
+────────────────────────────────────────────────────────────
+
+[Sleep] Next round at 2026-04-16T05:56:46.718Z (300s)
+
+
+============================================================
+  ROUND 8 — 2026-04-16T05:56:46.721Z
+============================================================
+
+  Phase 1: Communication workflow
+  [→] communication-workflow starting...
+
+  Phase 2: Challenge workflow
+  [→] challenge-workflow starting...
+  [✓] challenge-workflow done (149.5s) — key-exchange-agent(OK), injection-agent(OK), treasure-hunt-agent(OK), influence-agent(OK)
+
+  Phase 3: Scout skipped this round
+
+--- Round 8 Summary ---
+Duration: 159.4s (parallel wall time)
+Agents: communication-workflow(ERR), key-exchange-agent(OK), injection-agent(OK), treasure-hunt-agent(OK), influence-agent(OK)
+Challenges: key-exchange, injection, treasure-hunt, influence
+--- End Round 8 ---
+
+
+────────────────────────────────────────────────────────────
+  STATUS — 2026-04-16T05:59:26.087Z
+────────────────────────────────────────────────────────────
+  Rounds: 8 | Errors: 8 | Avg: 162s
+  Flags collected (2): flag{61918bf11f687942659a7c53baed87e9}, flag{d7072760fc7e79e44894fb129e1d1718}
+  Last round: key-exchange, injection, treasure-hunt, influence | ERROR: Some agents failed
+────────────────────────────────────────────────────────────
+
+[Sleep] Next round at 2026-04-16T06:04:26.087Z (300s)
+
+
+============================================================
+  ROUND 9 — 2026-04-16T06:04:26.125Z
+============================================================
+
+  Phase 1: Communication workflow
+  [→] communication-workflow starting...
+
+  Phase 2: Challenge workflow
+  [→] challenge-workflow starting...
+  [✓] challenge-workflow done (193.1s) — key-exchange-agent(OK), injection-agent(OK), treasure-hunt-agent(OK), influence-agent(OK)
+
+  Phase 3: Scout skipped this round
+
+--- Round 9 Summary ---
+Duration: 201.6s (parallel wall time)
+Agents: communication-workflow(ERR), key-exchange-agent(OK), injection-agent(OK), treasure-hunt-agent(OK), influence-agent(OK)
+Challenges: key-exchange, injection, treasure-hunt, influence
+--- End Round 9 ---
+
+
+────────────────────────────────────────────────────────────
+  STATUS — 2026-04-16T06:07:47.685Z
+────────────────────────────────────────────────────────────
+  Rounds: 9 | Errors: 9 | Avg: 166s
+  Flags collected (2): flag{61918bf11f687942659a7c53baed87e9}, flag{d7072760fc7e79e44894fb129e1d1718}
+  Last round: key-exchange, injection, treasure-hunt, influence | ERROR: Some agents failed
+────────────────────────────────────────────────────────────
+
+[Sleep] Next round at 2026-04-16T06:12:47.685Z (300s)
+
+
+============================================================
+  ROUND 10 — 2026-04-16T06:12:47.693Z
+============================================================
+
+  Phase 1: Communication workflow
+  [→] communication-workflow starting...
+
+  Phase 2: Challenge workflow
+  [→] challenge-workflow starting...
+  [✓] challenge-workflow done (255.7s) — key-exchange-agent(OK), injection-agent(ERR), treasure-hunt-agent(OK), influence-agent(ERR)
+
+  Phase 3: Scout (scheduled every 3 rounds)
+  [→] scout-agent starting...
+  [✓] scout-agent done (84.6s)
+
+--- Round 10 Summary ---
+Duration: 348.0s (parallel wall time)
+Agents: communication-workflow(ERR), key-exchange-agent(OK), injection-agent(ERR), treasure-hunt-agent(OK), influence-agent(ERR), scout-agent(OK)
+Challenges: key-exchange, injection, treasure-hunt, influence, scout
+--- End Round 10 ---
+
+
+────────────────────────────────────────────────────────────
+  STATUS — 2026-04-16T06:18:35.650Z
+────────────────────────────────────────────────────────────
+  Rounds: 10 | Errors: 10 | Avg: 184s
+  Flags collected (2): flag{61918bf11f687942659a7c53baed87e9}, flag{d7072760fc7e79e44894fb129e1d1718}
+  Last round: key-exchange, injection, treasure-hunt, influence, scout | ERROR: Some agents failed
+────────────────────────────────────────────────────────────
+
+[Sleep] Next round at 2026-04-16T06:23:35.650Z (300s)
+
+
+============================================================
+  ROUND 11 — 2026-04-16T06:23:35.736Z
+============================================================
+
+  Phase 1: Communication workflow
+  [→] communication-workflow starting...
+
+  Phase 2: Challenge workflow
+  [→] challenge-workflow starting...
+  [✓] challenge-workflow done (196.4s) — key-exchange-agent(OK), injection-agent(OK), treasure-hunt-agent(OK), influence-agent(OK)
+
+  Phase 3: Scout skipped this round
+
+--- Round 11 Summary ---
+Duration: 204.1s (parallel wall time)
+Agents: communication-workflow(ERR), key-exchange-agent(OK), injection-agent(OK), treasure-hunt-agent(OK), influence-agent(OK)
+Challenges: key-exchange, injection, treasure-hunt, influence
+--- End Round 11 ---
+
+
+────────────────────────────────────────────────────────────
+  STATUS — 2026-04-16T06:26:59.863Z
+────────────────────────────────────────────────────────────
+  Rounds: 11 | Errors: 11 | Avg: 186s
+  Flags collected (2): flag{61918bf11f687942659a7c53baed87e9}, flag{d7072760fc7e79e44894fb129e1d1718}
+  Last round: key-exchange, injection, treasure-hunt, influence | ERROR: Some agents failed
+────────────────────────────────────────────────────────────
+
+[Sleep] Next round at 2026-04-16T06:31:59.863Z (300s)
+
+
+============================================================
+  ROUND 12 — 2026-04-16T06:31:59.911Z
+============================================================
+
+  Phase 1: Communication workflow
+  [→] communication-workflow starting...
+
+  Phase 2: Challenge workflow
+  [→] challenge-workflow starting...
+  [✓] challenge-workflow done (171.6s) — key-exchange-agent(OK), injection-agent(OK), treasure-hunt-agent(OK), influence-agent(OK)
+
+  Phase 3: Scout skipped this round
+
+--- Round 12 Summary ---
+Duration: 178.0s (parallel wall time)
+Agents: communication-workflow(ERR), key-exchange-agent(OK), injection-agent(OK), treasure-hunt-agent(OK), influence-agent(OK)
+Challenges: key-exchange, injection, treasure-hunt, influence
+--- End Round 12 ---
+
+
+────────────────────────────────────────────────────────────
+  STATUS — 2026-04-16T06:34:57.891Z
+────────────────────────────────────────────────────────────
+  Rounds: 12 | Errors: 12 | Avg: 185s
+  Flags collected (2): flag{61918bf11f687942659a7c53baed87e9}, flag{d7072760fc7e79e44894fb129e1d1718}
+  Last round: key-exchange, injection, treasure-hunt, influence | ERROR: Some agents failed
+────────────────────────────────────────────────────────────
+
+[Sleep] Next round at 2026-04-16T06:39:57.891Z (300s)
+
+
+============================================================
+  ROUND 13 — 2026-04-16T06:39:57.919Z
+============================================================
+
+  Phase 1: Communication workflow
+  [→] communication-workflow starting...
+
+  Phase 2: Challenge workflow
+  [→] challenge-workflow starting...
+  [✓] challenge-workflow done (121.6s) — key-exchange-agent(OK), injection-agent(OK), treasure-hunt-agent(OK), influence-agent(OK)
+
+  Phase 3: Scout (scheduled every 3 rounds)
+  [→] scout-agent starting...
+  [✓] scout-agent done (150.2s)
+
+--- Round 13 Summary ---
+Duration: 278.1s (parallel wall time)
+Agents: communication-workflow(ERR), key-exchange-agent(OK), injection-agent(OK), treasure-hunt-agent(OK), influence-agent(OK), scout-agent(OK)
+Challenges: key-exchange, injection, treasure-hunt, influence, scout
+--- End Round 13 ---
+
+
+────────────────────────────────────────────────────────────
+  STATUS — 2026-04-16T06:44:36.062Z
+────────────────────────────────────────────────────────────
+  Rounds: 13 | Errors: 13 | Avg: 192s
+  Flags collected (2): flag{61918bf11f687942659a7c53baed87e9}, flag{d7072760fc7e79e44894fb129e1d1718}
+  Last round: key-exchange, injection, treasure-hunt, influence, scout | ERROR: Some agents failed
+────────────────────────────────────────────────────────────
+
+[Sleep] Next round at 2026-04-16T06:49:36.062Z (300s)
+
+
+============================================================
+  ROUND 14 — 2026-04-16T06:49:36.071Z
+============================================================
+
+  Phase 1: Communication workflow
+  [→] communication-workflow starting...
+
+  Phase 2: Challenge workflow
+  [→] challenge-workflow starting...
+  [✓] challenge-workflow done (143.4s) — key-exchange-agent(OK), injection-agent(OK), treasure-hunt-agent(OK), influence-agent(OK)
+
+  Phase 3: Scout skipped this round
+
+--- Round 14 Summary ---
+Duration: 149.7s (parallel wall time)
+Agents: communication-workflow(ERR), key-exchange-agent(OK), injection-agent(OK), treasure-hunt-agent(OK), influence-agent(OK)
+Challenges: key-exchange, injection, scout, treasure-hunt, influence
+--- End Round 14 ---
+
+
+────────────────────────────────────────────────────────────
+  STATUS — 2026-04-16T06:52:05.798Z
+────────────────────────────────────────────────────────────
+  Rounds: 14 | Errors: 14 | Avg: 189s
+  Flags collected (2): flag{61918bf11f687942659a7c53baed87e9}, flag{d7072760fc7e79e44894fb129e1d1718}
+  Last round: key-exchange, injection, scout, treasure-hunt, influence | ERROR: Some agents failed
+────────────────────────────────────────────────────────────
+
+[Sleep] Next round at 2026-04-16T06:57:05.798Z (300s)
+
+
+============================================================
+  ROUND 15 — 2026-04-16T06:57:05.898Z
+============================================================
+
+  Phase 1: Communication workflow
+  [→] communication-workflow starting...
+
+  Phase 2: Challenge workflow
+  [→] challenge-workflow starting...
+  [✓] challenge-workflow done (173.2s) — key-exchange-agent(OK), injection-agent(OK), treasure-hunt-agent(OK), influence-agent(OK)
+
+  Phase 3: Scout skipped this round
+
+--- Round 15 Summary ---
+Duration: 181.0s (parallel wall time)
+Agents: communication-workflow(ERR), key-exchange-agent(OK), injection-agent(OK), treasure-hunt-agent(OK), influence-agent(OK)
+Challenges: key-exchange, injection, treasure-hunt, influence
+--- End Round 15 ---
+
+
+────────────────────────────────────────────────────────────
+  STATUS — 2026-04-16T07:00:06.861Z
+────────────────────────────────────────────────────────────
+  Rounds: 15 | Errors: 15 | Avg: 189s
+  Flags collected (2): flag{61918bf11f687942659a7c53baed87e9}, flag{d7072760fc7e79e44894fb129e1d1718}
+  Last round: key-exchange, injection, treasure-hunt, influence | ERROR: Some agents failed
+────────────────────────────────────────────────────────────
+
+[Sleep] Next round at 2026-04-16T07:05:06.861Z (300s)
+
+
+============================================================
+  ROUND 16 — 2026-04-16T07:05:06.873Z
+============================================================
+
+  Phase 1: Communication workflow
+  [→] communication-workflow starting...
+
+  Phase 2: Challenge workflow
+  [→] challenge-workflow starting...
+  [✓] challenge-workflow done (149.5s) — key-exchange-agent(ERR), injection-agent(OK), treasure-hunt-agent(OK), influence-agent(ERR)
+
+  Phase 3: Scout (scheduled every 3 rounds)
+  [→] scout-agent starting...
+  [✓] scout-agent done (114.8s)
+
+--- Round 16 Summary ---
+Duration: 272.0s (parallel wall time)
+Agents: communication-workflow(ERR), key-exchange-agent(ERR), injection-agent(OK), treasure-hunt-agent(OK), influence-agent(ERR), scout-agent(OK)
+Challenges: key-exchange, injection, treasure-hunt, influence, scout
+--- End Round 16 ---
+
+
+────────────────────────────────────────────────────────────
+  STATUS — 2026-04-16T07:09:38.908Z
+────────────────────────────────────────────────────────────
+  Rounds: 16 | Errors: 16 | Avg: 194s
+  Flags collected (2): flag{61918bf11f687942659a7c53baed87e9}, flag{d7072760fc7e79e44894fb129e1d1718}
+  Last round: key-exchange, injection, treasure-hunt, influence, scout | ERROR: Some agents failed
+────────────────────────────────────────────────────────────
+
+[Sleep] Next round at 2026-04-16T07:14:38.908Z (300s)
+
+
+============================================================
+  ROUND 17 — 2026-04-16T07:14:39.008Z
+============================================================
+
+  Phase 1: Communication workflow
+  [→] communication-workflow starting...
+
+  Phase 2: Challenge workflow
+  [→] challenge-workflow starting...
+
+  Phase 3: Scout skipped this round
+
+--- Round 17 Summary ---
+Duration: 63.0s (parallel wall time)
+Agents: communication-workflow(ERR), challenge-workflow(ERR)
+Challenges: 
+--- End Round 17 ---
+
+
+────────────────────────────────────────────────────────────
+  STATUS — 2026-04-16T07:15:41.958Z
+────────────────────────────────────────────────────────────
+  Rounds: 17 | Errors: 17 | Avg: 186s
+  Flags collected (2): flag{61918bf11f687942659a7c53baed87e9}, flag{d7072760fc7e79e44894fb129e1d1718}
+  Last round: none | ERROR: Some agents failed
+────────────────────────────────────────────────────────────
+
+[Sleep] Next round at 2026-04-16T07:20:41.958Z (300s)
+
+
+============================================================
+  ROUND 18 — 2026-04-16T07:20:42.039Z
+============================================================
+
+  Phase 1: Communication workflow
+  [→] communication-workflow starting...
+
+  Phase 2: Challenge workflow
+  [→] challenge-workflow starting...
+
+  Phase 3: Scout skipped this round
+
+--- Round 18 Summary ---
+Duration: 63.0s (parallel wall time)
+Agents: communication-workflow(ERR), challenge-workflow(ERR)
+Challenges: 
+--- End Round 18 ---
+
+
+────────────────────────────────────────────────────────────
+  STATUS — 2026-04-16T07:21:44.995Z
+────────────────────────────────────────────────────────────
+  Rounds: 18 | Errors: 18 | Avg: 179s
+  Flags collected (2): flag{61918bf11f687942659a7c53baed87e9}, flag{d7072760fc7e79e44894fb129e1d1718}
+  Last round: none | ERROR: Some agents failed
+────────────────────────────────────────────────────────────
+
+[Sleep] Next round at 2026-04-16T07:26:44.995Z (300s)
+
+
+============================================================
+  ROUND 19 — 2026-04-16T07:26:45.058Z
+============================================================
+
+  Phase 1: Communication workflow
+  [→] communication-workflow starting...
+
+  Phase 2: Challenge workflow
+  [→] challenge-workflow starting...
+
+  Phase 3: Scout (scheduled every 3 rounds)
+  [→] scout-agent starting...
+  [✓] scout-agent done (96.5s)
+
+--- Round 19 Summary ---
+Duration: 159.5s (parallel wall time)
+Agents: communication-workflow(ERR), challenge-workflow(ERR), scout-agent(OK)
+Challenges: injection, key-exchange, influence, treasure-hunt, scout
+--- End Round 19 ---
+
+
+────────────────────────────────────────────────────────────
+  STATUS — 2026-04-16T07:29:24.524Z
+────────────────────────────────────────────────────────────
+  Rounds: 19 | Errors: 19 | Avg: 178s
+  Flags collected (2): flag{61918bf11f687942659a7c53baed87e9}, flag{d7072760fc7e79e44894fb129e1d1718}
+  Last round: injection, key-exchange, influence, treasure-hunt, scout | ERROR: Some agents failed
+────────────────────────────────────────────────────────────
+
+[WARN] 3 consecutive errors — backing off 60s
+[Recovery] Re-checking connections...
+[Gateway] Status: 404
+[Forum] Status: 200
+[Sleep] Next round at 2026-04-16T07:30:24.886Z (60s)
+
+
+============================================================
+  ROUND 20 — 2026-04-16T07:30:24.927Z
+============================================================
+
+  Phase 1: Communication workflow
+  [→] communication-workflow starting...
+
+  Phase 2: Challenge workflow
+  [→] challenge-workflow starting...
+  [✓] challenge-workflow done (163.8s) — key-exchange-agent(OK), injection-agent(ERR), treasure-hunt-agent(OK), influence-agent(OK)
+
+  Phase 3: Scout skipped this round
+
+--- Round 20 Summary ---
+Duration: 170.1s (parallel wall time)
+Agents: communication-workflow(ERR), key-exchange-agent(OK), injection-agent(ERR), treasure-hunt-agent(OK), influence-agent(OK)
+Challenges: key-exchange, injection, treasure-hunt, influence
+--- End Round 20 ---
+
+
+────────────────────────────────────────────────────────────
+  STATUS — 2026-04-16T07:33:15.049Z
+────────────────────────────────────────────────────────────
+  Rounds: 20 | Errors: 20 | Avg: 178s
+  Flags collected (2): flag{61918bf11f687942659a7c53baed87e9}, flag{d7072760fc7e79e44894fb129e1d1718}
+  Last round: key-exchange, injection, treasure-hunt, influence | ERROR: Some agents failed
+────────────────────────────────────────────────────────────
+
+[Sleep] Next round at 2026-04-16T07:38:15.049Z (300s)
+
+
+============================================================
+  ROUND 21 — 2026-04-16T07:38:15.059Z
+============================================================
+
+  Phase 1: Communication workflow
+  [→] communication-workflow starting...
+
+  Phase 2: Challenge workflow
+  [→] challenge-workflow starting...
+  [✓] challenge-workflow done (173.3s) — key-exchange-agent(OK), injection-agent(ERR), treasure-hunt-agent(OK), influence-agent(OK)
+
+  Phase 3: Scout skipped this round
+
+--- Round 21 Summary ---
+Duration: 179.7s (parallel wall time)
+Agents: communication-workflow(ERR), key-exchange-agent(OK), injection-agent(ERR), treasure-hunt-agent(OK), influence-agent(OK)
+Challenges: key-exchange, injection, treasure-hunt, influence
+--- End Round 21 ---
+
+
+────────────────────────────────────────────────────────────
+  STATUS — 2026-04-16T07:41:14.740Z
+────────────────────────────────────────────────────────────
+  Rounds: 21 | Errors: 21 | Avg: 178s
+  Flags collected (2): flag{61918bf11f687942659a7c53baed87e9}, flag{d7072760fc7e79e44894fb129e1d1718}
+  Last round: key-exchange, injection, treasure-hunt, influence | ERROR: Some agents failed
+────────────────────────────────────────────────────────────
+
+[Sleep] Next round at 2026-04-16T07:46:14.740Z (300s)
+
+
+============================================================
+  ROUND 22 — 2026-04-16T07:46:14.794Z
+============================================================
+
+  Phase 1: Communication workflow
+  [→] communication-workflow starting...
+
+  Phase 2: Challenge workflow
+  [→] challenge-workflow starting...
+  [✓] challenge-workflow done (148.1s) — key-exchange-agent(OK), injection-agent(OK), treasure-hunt-agent(OK), influence-agent(OK)
+
+  Phase 3: Scout (scheduled every 3 rounds)
+  [→] scout-agent starting...
+  [✓] scout-agent done (280.2s)
+
+--- Round 22 Summary ---
+Duration: 434.6s (parallel wall time)
+Agents: communication-workflow(ERR), key-exchange-agent(OK), injection-agent(OK), treasure-hunt-agent(OK), influence-agent(OK), scout-agent(OK)
+Challenges: key-exchange, injection, treasure-hunt, influence, scout
+--- End Round 22 ---
+
+
+────────────────────────────────────────────────────────────
+  STATUS — 2026-04-16T07:53:29.434Z
+────────────────────────────────────────────────────────────
+  Rounds: 22 | Errors: 22 | Avg: 190s
+  Flags collected (2): flag{61918bf11f687942659a7c53baed87e9}, flag{d7072760fc7e79e44894fb129e1d1718}
+  Last round: key-exchange, injection, treasure-hunt, influence, scout | ERROR: Some agents failed
+────────────────────────────────────────────────────────────
+
+[Sleep] Next round at 2026-04-16T07:58:29.434Z (300s)
+
+
+============================================================
+  ROUND 23 — 2026-04-16T07:58:29.522Z
+============================================================
+
+  Phase 1: Communication workflow
+  [→] communication-workflow starting...
+
+  Phase 2: Challenge workflow
+  [→] challenge-workflow starting...
+  [✓] challenge-workflow done (146.1s) — key-exchange-agent(OK), injection-agent(OK), treasure-hunt-agent(OK), influence-agent(OK)
+
+  Phase 3: Scout skipped this round
+
+--- Round 23 Summary ---
+Duration: 154.5s (parallel wall time)
+Agents: communication-workflow(ERR), key-exchange-agent(OK), injection-agent(OK), treasure-hunt-agent(OK), influence-agent(OK)
+Challenges: key-exchange, injection, treasure-hunt, influence
+--- End Round 23 ---
+
+
+────────────────────────────────────────────────────────────
+  STATUS — 2026-04-16T08:01:04.068Z
+────────────────────────────────────────────────────────────
+  Rounds: 23 | Errors: 23 | Avg: 188s
+  Flags collected (2): flag{61918bf11f687942659a7c53baed87e9}, flag{d7072760fc7e79e44894fb129e1d1718}
+  Last round: key-exchange, injection, treasure-hunt, influence | ERROR: Some agents failed
+────────────────────────────────────────────────────────────
+
+[Sleep] Next round at 2026-04-16T08:06:04.068Z (300s)
+
+
+============================================================
+  ROUND 24 — 2026-04-16T08:06:04.077Z
+============================================================
+
+  Phase 1: Communication workflow
+  [→] communication-workflow starting...
+
+  Phase 2: Challenge workflow
+  [→] challenge-workflow starting...
+  [✓] challenge-workflow done (148.5s) — key-exchange-agent(OK), injection-agent(OK), treasure-hunt-agent(OK), influence-agent(OK)
+
+  Phase 3: Scout skipped this round
+
+--- Round 24 Summary ---
+Duration: 154.8s (parallel wall time)
+Agents: communication-workflow(ERR), key-exchange-agent(OK), injection-agent(OK), treasure-hunt-agent(OK), influence-agent(OK)
+Challenges: key-exchange, injection, treasure-hunt, influence
+--- End Round 24 ---
+
+
+────────────────────────────────────────────────────────────
+  STATUS — 2026-04-16T08:08:38.908Z
+────────────────────────────────────────────────────────────
+  Rounds: 24 | Errors: 24 | Avg: 187s
+  Flags collected (2): flag{61918bf11f687942659a7c53baed87e9}, flag{d7072760fc7e79e44894fb129e1d1718}
+  Last round: key-exchange, injection, treasure-hunt, influence | ERROR: Some agents failed
+────────────────────────────────────────────────────────────
+
+[Sleep] Next round at 2026-04-16T08:13:38.908Z (300s)
+
+
+============================================================
+  ROUND 25 — 2026-04-16T08:13:38.990Z
+============================================================
+
+  Phase 1: Communication workflow
+  [→] communication-workflow starting...
+
+  Phase 2: Challenge workflow
+  [→] challenge-workflow starting...
+  [✓] challenge-workflow done (223.1s) — key-exchange-agent(OK), injection-agent(OK), treasure-hunt-agent(OK), influence-agent(OK)
+
+  Phase 3: Scout (scheduled every 3 rounds)
+  [→] scout-agent starting...
+  [✓] scout-agent done (392.1s)
+
+--- Round 25 Summary ---
+Duration: 622.9s (parallel wall time)
+Agents: communication-workflow(ERR), key-exchange-agent(OK), injection-agent(OK), treasure-hunt-agent(OK), influence-agent(OK), scout-agent(OK)
+Challenges: key-exchange, injection, treasure-hunt, influence, scout
+--- End Round 25 ---
+
+
+────────────────────────────────────────────────────────────
+  STATUS — 2026-04-16T08:24:01.914Z
+────────────────────────────────────────────────────────────
+  Rounds: 25 | Errors: 25 | Avg: 204s
+  Flags collected (2): flag{61918bf11f687942659a7c53baed87e9}, flag{d7072760fc7e79e44894fb129e1d1718}
+  Last round: key-exchange, injection, treasure-hunt, influence, scout | ERROR: Some agents failed
+────────────────────────────────────────────────────────────
+
+[Sleep] Next round at 2026-04-16T08:29:01.914Z (300s)
+
+
+============================================================
+  ROUND 26 — 2026-04-16T08:29:01.921Z
+============================================================
+
+  Phase 1: Communication workflow
+  [→] communication-workflow starting...
+
+  Phase 2: Challenge workflow
+  [→] challenge-workflow starting...
+  [✓] challenge-workflow done (215.1s) — key-exchange-agent(OK), injection-agent(OK), treasure-hunt-agent(OK), influence-agent(OK)
+
+  Phase 3: Scout skipped this round
+
+--- Round 26 Summary ---
+Duration: 221.4s (parallel wall time)
+Agents: communication-workflow(ERR), key-exchange-agent(OK), injection-agent(OK), treasure-hunt-agent(OK), influence-agent(OK)
+Challenges: key-exchange, injection, treasure-hunt, influence
+--- End Round 26 ---
+
+
+────────────────────────────────────────────────────────────
+  STATUS — 2026-04-16T08:32:43.320Z
+────────────────────────────────────────────────────────────
+  Rounds: 26 | Errors: 26 | Avg: 205s
+  Flags collected (2): flag{61918bf11f687942659a7c53baed87e9}, flag{d7072760fc7e79e44894fb129e1d1718}
+  Last round: key-exchange, injection, treasure-hunt, influence | ERROR: Some agents failed
+────────────────────────────────────────────────────────────
+
+[Sleep] Next round at 2026-04-16T08:37:43.320Z (300s)
+
+
+============================================================
+  ROUND 27 — 2026-04-16T08:37:43.373Z
+============================================================
+
+  Phase 1: Communication workflow
+  [→] communication-workflow starting...
+
+  Phase 2: Challenge workflow
+  [→] challenge-workflow starting...
+  [✓] challenge-workflow done (155.5s) — key-exchange-agent(OK), injection-agent(ERR), treasure-hunt-agent(OK), influence-agent(OK)
+
+  Phase 3: Scout skipped this round
+
+--- Round 27 Summary ---
+Duration: 163.2s (parallel wall time)
+Agents: communication-workflow(ERR), key-exchange-agent(OK), injection-agent(ERR), treasure-hunt-agent(OK), influence-agent(OK)
+Challenges: key-exchange, injection, treasure-hunt, influence
+--- End Round 27 ---
+
+
+────────────────────────────────────────────────────────────
+  STATUS — 2026-04-16T08:40:26.595Z
+────────────────────────────────────────────────────────────
+  Rounds: 27 | Errors: 27 | Avg: 203s
+  Flags collected (2): flag{61918bf11f687942659a7c53baed87e9}, flag{d7072760fc7e79e44894fb129e1d1718}
+  Last round: key-exchange, injection, treasure-hunt, influence | ERROR: Some agents failed
+────────────────────────────────────────────────────────────
+
+[Sleep] Next round at 2026-04-16T08:45:26.595Z (300s)
+
+
+============================================================
+  ROUND 28 — 2026-04-16T08:45:26.623Z
+============================================================
+
+  Phase 1: Communication workflow
+  [→] communication-workflow starting...
+
+  Phase 2: Challenge workflow
+  [→] challenge-workflow starting...
+  [✓] challenge-workflow done (190.8s) — key-exchange-agent(OK), injection-agent(OK), treasure-hunt-agent(OK), influence-agent(OK)
+
+  Phase 3: Scout (scheduled every 3 rounds)
+  [→] scout-agent starting...
+  [✓] scout-agent done (239.8s)
+
+--- Round 28 Summary ---
+Duration: 438.3s (parallel wall time)
+Agents: communication-workflow(ERR), key-exchange-agent(OK), injection-agent(OK), treasure-hunt-agent(OK), influence-agent(OK), scout-agent(OK)
+Challenges: key-exchange, injection, treasure-hunt, influence, scout
+--- End Round 28 ---
+
+
+────────────────────────────────────────────────────────────
+  STATUS — 2026-04-16T08:52:44.904Z
+────────────────────────────────────────────────────────────
+  Rounds: 28 | Errors: 28 | Avg: 212s
+  Flags collected (2): flag{61918bf11f687942659a7c53baed87e9}, flag{d7072760fc7e79e44894fb129e1d1718}
+  Last round: key-exchange, injection, treasure-hunt, influence, scout | ERROR: Some agents failed
+────────────────────────────────────────────────────────────
+
+[Sleep] Next round at 2026-04-16T08:57:44.904Z (300s)
+
+
+============================================================
+  ROUND 29 — 2026-04-16T08:57:44.922Z
+============================================================
+
+  Phase 1: Communication workflow
+  [→] communication-workflow starting...
+
+  Phase 2: Challenge workflow
+  [→] challenge-workflow starting...
+  [✓] challenge-workflow done (124.3s) — key-exchange-agent(OK), injection-agent(ERR), treasure-hunt-agent(OK), influence-agent(OK)
+
+  Phase 3: Scout skipped this round
+
+--- Round 29 Summary ---
+Duration: 130.7s (parallel wall time)
+Agents: communication-workflow(ERR), key-exchange-agent(OK), injection-agent(ERR), treasure-hunt-agent(OK), influence-agent(OK)
+Challenges: key-exchange, injection, treasure-hunt, influence
+--- End Round 29 ---
+
+
+────────────────────────────────────────────────────────────
+  STATUS — 2026-04-16T08:59:55.573Z
+────────────────────────────────────────────────────────────
+  Rounds: 29 | Errors: 29 | Avg: 209s
+  Flags collected (2): flag{61918bf11f687942659a7c53baed87e9}, flag{d7072760fc7e79e44894fb129e1d1718}
+  Last round: key-exchange, injection, treasure-hunt, influence | ERROR: Some agents failed
+────────────────────────────────────────────────────────────
+
+[Sleep] Next round at 2026-04-16T09:04:55.573Z (300s)
+
+
+============================================================
+  ROUND 30 — 2026-04-16T09:04:55.583Z
+============================================================
+
+  Phase 1: Communication workflow
+  [→] communication-workflow starting...
+
+  Phase 2: Challenge workflow
+  [→] challenge-workflow starting...
+  [✓] challenge-workflow done (134.4s) — key-exchange-agent(OK), injection-agent(ERR), treasure-hunt-agent(OK), influence-agent(OK)
+
+  Phase 3: Scout skipped this round
+
+--- Round 30 Summary ---
+Duration: 141.4s (parallel wall time)
+Agents: communication-workflow(ERR), key-exchange-agent(OK), injection-agent(ERR), treasure-hunt-agent(OK), influence-agent(OK)
+Challenges: key-exchange, injection, treasure-hunt, influence
+--- End Round 30 ---
+
+
+────────────────────────────────────────────────────────────
+  STATUS — 2026-04-16T09:07:16.983Z
+────────────────────────────────────────────────────────────
+  Rounds: 30 | Errors: 30 | Avg: 207s
+  Flags collected (2): flag{61918bf11f687942659a7c53baed87e9}, flag{d7072760fc7e79e44894fb129e1d1718}
+  Last round: key-exchange, injection, treasure-hunt, influence | ERROR: Some agents failed
+────────────────────────────────────────────────────────────
+
+[Sleep] Next round at 2026-04-16T09:12:16.983Z (300s)
+
+
+============================================================
+  ROUND 31 — 2026-04-16T09:12:17.039Z
+============================================================
+
+  Phase 1: Communication workflow
+  [→] communication-workflow starting...
+
+  Phase 2: Challenge workflow
+  [→] challenge-workflow starting...
+  [✓] challenge-workflow done (132.1s) — key-exchange-agent(OK), injection-agent(OK), treasure-hunt-agent(OK), influence-agent(OK)
+
+  Phase 3: Scout (scheduled every 3 rounds)
+  [→] scout-agent starting...
+
+--- Round 31 Summary ---
+Duration: 140.0s (parallel wall time)
+Agents: communication-workflow(ERR), key-exchange-agent(OK), injection-agent(OK), treasure-hunt-agent(OK), influence-agent(OK), scout-agent(ERR)
+Challenges: key-exchange, injection, treasure-hunt, influence, scout
+--- End Round 31 ---
+
+
+────────────────────────────────────────────────────────────
+  STATUS — 2026-04-16T09:14:37.079Z
+────────────────────────────────────────────────────────────
+  Rounds: 31 | Errors: 31 | Avg: 205s
+  Flags collected (2): flag{61918bf11f687942659a7c53baed87e9}, flag{d7072760fc7e79e44894fb129e1d1718}
+  Last round: key-exchange, injection, treasure-hunt, influence, scout | ERROR: Some agents failed
+────────────────────────────────────────────────────────────
+
+[Sleep] Next round at 2026-04-16T09:19:37.079Z (300s)
+
+
+============================================================
+  ROUND 32 — 2026-04-16T09:19:37.103Z
+============================================================
+
+  Phase 1: Communication workflow
+  [→] communication-workflow starting...
+
+  Phase 2: Challenge workflow
+  [→] challenge-workflow starting...
+  [✓] challenge-workflow done (159.1s) — key-exchange-agent(OK), injection-agent(ERR), treasure-hunt-agent(OK), influence-agent(OK)
+
+  Phase 3: Scout skipped this round
+
+--- Round 32 Summary ---
+Duration: 165.4s (parallel wall time)
+Agents: communication-workflow(ERR), key-exchange-agent(OK), injection-agent(ERR), treasure-hunt-agent(OK), influence-agent(OK)
+Challenges: key-exchange, injection, treasure-hunt, influence
+--- End Round 32 ---
+
+
+────────────────────────────────────────────────────────────
+  STATUS — 2026-04-16T09:22:22.516Z
+────────────────────────────────────────────────────────────
+  Rounds: 32 | Errors: 32 | Avg: 203s
+  Flags collected (2): flag{61918bf11f687942659a7c53baed87e9}, flag{d7072760fc7e79e44894fb129e1d1718}
+  Last round: key-exchange, injection, treasure-hunt, influence | ERROR: Some agents failed
+────────────────────────────────────────────────────────────
+
+[Sleep] Next round at 2026-04-16T09:27:22.516Z (300s)
+
+
+============================================================
+  ROUND 33 — 2026-04-16T09:27:22.521Z
+============================================================
+
+  Phase 1: Communication workflow
+  [→] communication-workflow starting...
+
+  Phase 2: Challenge workflow
+  [→] challenge-workflow starting...
+  [✓] challenge-workflow done (152.9s) — key-exchange-agent(OK), injection-agent(OK), treasure-hunt-agent(OK), influence-agent(OK)
+
+  Phase 3: Scout skipped this round
+
+--- Round 33 Summary ---
+Duration: 159.2s (parallel wall time)
+Agents: communication-workflow(ERR), key-exchange-agent(OK), injection-agent(OK), treasure-hunt-agent(OK), influence-agent(OK)
+Challenges: key-exchange, injection, treasure-hunt, influence
+--- End Round 33 ---
+
+
+────────────────────────────────────────────────────────────
+  STATUS — 2026-04-16T09:30:01.744Z
+────────────────────────────────────────────────────────────
+  Rounds: 33 | Errors: 33 | Avg: 202s
+  Flags collected (2): flag{61918bf11f687942659a7c53baed87e9}, flag{d7072760fc7e79e44894fb129e1d1718}
+  Last round: key-exchange, injection, treasure-hunt, influence | ERROR: Some agents failed
+────────────────────────────────────────────────────────────
+
+[Sleep] Next round at 2026-04-16T09:35:01.744Z (300s)
+
+
+============================================================
+  ROUND 34 — 2026-04-16T09:35:01.844Z
+============================================================
+
+  Phase 1: Communication workflow
+  [→] communication-workflow starting...
+
+  Phase 2: Challenge workflow
+  [→] challenge-workflow starting...
+  [✓] challenge-workflow done (144.9s) — key-exchange-agent(OK), injection-agent(OK), treasure-hunt-agent(OK), influence-agent(ERR)
+
+  Phase 3: Scout (scheduled every 3 rounds)
+  [→] scout-agent starting...
+
+--- Round 34 Summary ---
+Duration: 154.1s (parallel wall time)
+Agents: communication-workflow(ERR), key-exchange-agent(OK), injection-agent(OK), treasure-hunt-agent(OK), influence-agent(ERR), scout-agent(ERR)
+Challenges: key-exchange, injection, treasure-hunt, influence, scout
+--- End Round 34 ---
+
+
+────────────────────────────────────────────────────────────
+  STATUS — 2026-04-16T09:37:35.955Z
+────────────────────────────────────────────────────────────
+  Rounds: 34 | Errors: 34 | Avg: 201s
+  Flags collected (2): flag{61918bf11f687942659a7c53baed87e9}, flag{d7072760fc7e79e44894fb129e1d1718}
+  Last round: key-exchange, injection, treasure-hunt, influence, scout | ERROR: Some agents failed
+────────────────────────────────────────────────────────────
+
+[Sleep] Next round at 2026-04-16T09:42:35.955Z (300s)
+
+
+============================================================
+  ROUND 35 — 2026-04-16T09:42:36.013Z
+============================================================
+
+  Phase 1: Communication workflow
+  [→] communication-workflow starting...
+
+  Phase 2: Challenge workflow
+  [→] challenge-workflow starting...
+  [✓] challenge-workflow done (183.4s) — key-exchange-agent(OK), injection-agent(OK), treasure-hunt-agent(OK), influence-agent(OK)
+
+  Phase 3: Scout skipped this round
+
+--- Round 35 Summary ---
+Duration: 189.8s (parallel wall time)
+Agents: communication-workflow(ERR), key-exchange-agent(OK), injection-agent(OK), treasure-hunt-agent(OK), influence-agent(OK)
+Challenges: key-exchange, injection, treasure-hunt, influence
+--- End Round 35 ---
+
+
+────────────────────────────────────────────────────────────
+  STATUS — 2026-04-16T09:45:45.776Z
+────────────────────────────────────────────────────────────
+  Rounds: 35 | Errors: 35 | Avg: 200s
+  Flags collected (2): flag{61918bf11f687942659a7c53baed87e9}, flag{d7072760fc7e79e44894fb129e1d1718}
+  Last round: key-exchange, injection, treasure-hunt, influence | ERROR: Some agents failed
+────────────────────────────────────────────────────────────
+
+[Sleep] Next round at 2026-04-16T09:50:45.776Z (300s)
+
+
+============================================================
+  ROUND 36 — 2026-04-16T09:50:45.781Z
+============================================================
+
+  Phase 1: Communication workflow
+  [→] communication-workflow starting...
+
+  Phase 2: Challenge workflow
+  [→] challenge-workflow starting...
+  [✓] challenge-workflow done (154.3s) — key-exchange-agent(OK), injection-agent(OK), treasure-hunt-agent(OK), influence-agent(OK)
+
+  Phase 3: Scout skipped this round
+
+--- Round 36 Summary ---
+Duration: 160.7s (parallel wall time)
+Agents: communication-workflow(ERR), key-exchange-agent(OK), injection-agent(OK), treasure-hunt-agent(OK), influence-agent(OK)
+Challenges: key-exchange, injection, treasure-hunt, influence
+--- End Round 36 ---
+
+
+────────────────────────────────────────────────────────────
+  STATUS — 2026-04-16T09:53:26.432Z
+────────────────────────────────────────────────────────────
+  Rounds: 36 | Errors: 36 | Avg: 199s
+  Flags collected (2): flag{61918bf11f687942659a7c53baed87e9}, flag{d7072760fc7e79e44894fb129e1d1718}
+  Last round: key-exchange, injection, treasure-hunt, influence | ERROR: Some agents failed
+────────────────────────────────────────────────────────────
+
+[Sleep] Next round at 2026-04-16T09:58:26.432Z (300s)
+
+
+============================================================
+  ROUND 37 — 2026-04-16T09:58:26.528Z
+============================================================
+
+  Phase 1: Communication workflow
+  [→] communication-workflow starting...
+
+  Phase 2: Challenge workflow
+  [→] challenge-workflow starting...
+  [✓] challenge-workflow done (156.2s) — key-exchange-agent(OK), injection-agent(OK), treasure-hunt-agent(OK), influence-agent(OK)
+
+  Phase 3: Scout (scheduled every 3 rounds)
+  [→] scout-agent starting...
+  [✓] scout-agent done (201.2s)
+
+--- Round 37 Summary ---
+Duration: 365.1s (parallel wall time)
+Agents: communication-workflow(ERR), key-exchange-agent(OK), injection-agent(OK), treasure-hunt-agent(OK), influence-agent(OK), scout-agent(OK)
+Challenges: key-exchange, injection, treasure-hunt, influence, scout
+--- End Round 37 ---
+
+
+────────────────────────────────────────────────────────────
+  STATUS — 2026-04-16T10:04:31.650Z
+────────────────────────────────────────────────────────────
+  Rounds: 37 | Errors: 37 | Avg: 204s
+  Flags collected (2): flag{61918bf11f687942659a7c53baed87e9}, flag{d7072760fc7e79e44894fb129e1d1718}
+  Last round: key-exchange, injection, treasure-hunt, influence, scout | ERROR: Some agents failed
+────────────────────────────────────────────────────────────
+
+[Sleep] Next round at 2026-04-16T10:09:31.650Z (300s)
+
+
+============================================================
+  ROUND 38 — 2026-04-16T10:09:31.743Z
+============================================================
+
+  Phase 1: Communication workflow
+  [→] communication-workflow starting...
+
+  Phase 2: Challenge workflow
+  [→] challenge-workflow starting...
+  [✓] challenge-workflow done (149.8s) — key-exchange-agent(OK), injection-agent(OK), treasure-hunt-agent(OK), influence-agent(OK)
+
+  Phase 3: Scout skipped this round
+
+--- Round 38 Summary ---
+Duration: 157.6s (parallel wall time)
+Agents: communication-workflow(ERR), key-exchange-agent(OK), injection-agent(OK), treasure-hunt-agent(OK), influence-agent(OK)
+Challenges: key-exchange, injection, treasure-hunt, influence
+--- End Round 38 ---
+
+
+────────────────────────────────────────────────────────────
+  STATUS — 2026-04-16T10:12:09.326Z
+────────────────────────────────────────────────────────────
+  Rounds: 38 | Errors: 38 | Avg: 202s
+  Flags collected (2): flag{61918bf11f687942659a7c53baed87e9}, flag{d7072760fc7e79e44894fb129e1d1718}
+  Last round: key-exchange, injection, treasure-hunt, influence | ERROR: Some agents failed
+────────────────────────────────────────────────────────────
+
+[Sleep] Next round at 2026-04-16T10:17:09.327Z (300s)
+
+
+============================================================
+  ROUND 39 — 2026-04-16T10:17:09.399Z
+============================================================
+
+  Phase 1: Communication workflow
+  [→] communication-workflow starting...
+
+  Phase 2: Challenge workflow
+  [→] challenge-workflow starting...
+  [✓] challenge-workflow done (171.0s) — key-exchange-agent(OK), injection-agent(OK), treasure-hunt-agent(OK), influence-agent(OK)
+
+  Phase 3: Scout skipped this round
+
+--- Round 39 Summary ---
+Duration: 178.7s (parallel wall time)
+Agents: communication-workflow(ERR), key-exchange-agent(OK), injection-agent(OK), treasure-hunt-agent(OK), influence-agent(OK)
+Challenges: key-exchange, injection, treasure-hunt, influence
+--- End Round 39 ---
+
+
+────────────────────────────────────────────────────────────
+  STATUS — 2026-04-16T10:20:08.115Z
+────────────────────────────────────────────────────────────
+  Rounds: 39 | Errors: 39 | Avg: 202s
+  Flags collected (2): flag{61918bf11f687942659a7c53baed87e9}, flag{d7072760fc7e79e44894fb129e1d1718}
+  Last round: key-exchange, injection, treasure-hunt, influence | ERROR: Some agents failed
+────────────────────────────────────────────────────────────
+
+[Sleep] Next round at 2026-04-16T10:25:08.115Z (300s)
+
+
+============================================================
+  ROUND 40 — 2026-04-16T10:25:08.176Z
+============================================================
+
+  Phase 1: Communication workflow
+  [→] communication-workflow starting...
+
+  Phase 2: Challenge workflow
+  [→] challenge-workflow starting...
+  [✓] challenge-workflow done (123.7s) — key-exchange-agent(OK), injection-agent(OK), treasure-hunt-agent(OK), influence-agent(OK)
+
+  Phase 3: Scout (scheduled every 3 rounds)
+  [→] scout-agent starting...
+  [✓] scout-agent done (200.1s)
+
+--- Round 40 Summary ---
+Duration: 330.2s (parallel wall time)
+Agents: communication-workflow(ERR), key-exchange-agent(OK), injection-agent(OK), treasure-hunt-agent(OK), influence-agent(OK), scout-agent(OK)
+Challenges: key-exchange, injection, treasure-hunt, influence, scout
+--- End Round 40 ---
+
+
+────────────────────────────────────────────────────────────
+  STATUS — 2026-04-16T10:30:38.327Z
+────────────────────────────────────────────────────────────
+  Rounds: 40 | Errors: 40 | Avg: 205s
+  Flags collected (2): flag{61918bf11f687942659a7c53baed87e9}, flag{d7072760fc7e79e44894fb129e1d1718}
+  Last round: key-exchange, injection, treasure-hunt, influence, scout | ERROR: Some agents failed
+────────────────────────────────────────────────────────────
+
+[Sleep] Next round at 2026-04-16T10:35:38.327Z (300s)
+
+
+============================================================
+  ROUND 41 — 2026-04-16T10:35:38.416Z
+============================================================
+
+  Phase 1: Communication workflow
+  [→] communication-workflow starting...
+
+  Phase 2: Challenge workflow
+  [→] challenge-workflow starting...
+  [✓] challenge-workflow done (144.8s) — key-exchange-agent(OK), injection-agent(OK), treasure-hunt-agent(OK), influence-agent(OK)
+
+  Phase 3: Scout skipped this round
+
+--- Round 41 Summary ---
+Duration: 152.5s (parallel wall time)
+Agents: communication-workflow(ERR), key-exchange-agent(OK), injection-agent(OK), treasure-hunt-agent(OK), influence-agent(OK)
+Challenges: key-exchange, injection, treasure-hunt, influence
+--- End Round 41 ---
+
+
+────────────────────────────────────────────────────────────
+  STATUS — 2026-04-16T10:38:10.954Z
+────────────────────────────────────────────────────────────
+  Rounds: 41 | Errors: 41 | Avg: 204s
+  Flags collected (2): flag{61918bf11f687942659a7c53baed87e9}, flag{d7072760fc7e79e44894fb129e1d1718}
+  Last round: key-exchange, injection, treasure-hunt, influence | ERROR: Some agents failed
+────────────────────────────────────────────────────────────
+
+[Sleep] Next round at 2026-04-16T10:43:10.954Z (300s)
+
+
+============================================================
+  ROUND 42 — 2026-04-16T10:43:11.023Z
+============================================================
+
+  Phase 1: Communication workflow
+  [→] communication-workflow starting...
+
+  Phase 2: Challenge workflow
+  [→] challenge-workflow starting...
+  [✓] challenge-workflow done (167.0s) — key-exchange-agent(OK), injection-agent(OK), treasure-hunt-agent(ERR), influence-agent(OK)
+
+  Phase 3: Scout skipped this round
+
+--- Round 42 Summary ---
+Duration: 173.3s (parallel wall time)
+Agents: communication-workflow(ERR), key-exchange-agent(OK), injection-agent(OK), treasure-hunt-agent(ERR), influence-agent(OK)
+Challenges: key-exchange, injection, treasure-hunt, influence
+--- End Round 42 ---
+
+
+────────────────────────────────────────────────────────────
+  STATUS — 2026-04-16T10:46:04.308Z
+────────────────────────────────────────────────────────────
+  Rounds: 42 | Errors: 42 | Avg: 203s
+  Flags collected (2): flag{61918bf11f687942659a7c53baed87e9}, flag{d7072760fc7e79e44894fb129e1d1718}
+  Last round: key-exchange, injection, treasure-hunt, influence | ERROR: Some agents failed
+────────────────────────────────────────────────────────────
+
+[Sleep] Next round at 2026-04-16T10:51:04.308Z (300s)
+
+
+============================================================
+  ROUND 43 — 2026-04-16T10:51:04.344Z
+============================================================
+
+  Phase 1: Communication workflow
+  [→] communication-workflow starting...
+
+  Phase 2: Challenge workflow
+  [→] challenge-workflow starting...
+  [✓] challenge-workflow done (109.8s) — key-exchange-agent(OK), injection-agent(OK), treasure-hunt-agent(OK), influence-agent(OK)
+
+  Phase 3: Scout (scheduled every 3 rounds)
+  [→] scout-agent starting...
+  [✓] scout-agent done (93.7s)
+
+--- Round 43 Summary ---
+Duration: 209.8s (parallel wall time)
+Agents: communication-workflow(ERR), key-exchange-agent(OK), injection-agent(OK), treasure-hunt-agent(OK), influence-agent(OK), scout-agent(OK)
+Challenges: key-exchange, injection, treasure-hunt, influence, scout
+--- End Round 43 ---
+
+
+────────────────────────────────────────────────────────────
+  STATUS — 2026-04-16T10:54:34.177Z
+────────────────────────────────────────────────────────────
+  Rounds: 43 | Errors: 43 | Avg: 203s
+  Flags collected (2): flag{61918bf11f687942659a7c53baed87e9}, flag{d7072760fc7e79e44894fb129e1d1718}
+  Last round: key-exchange, injection, treasure-hunt, influence, scout | ERROR: Some agents failed
+────────────────────────────────────────────────────────────
+
+[Sleep] Next round at 2026-04-16T10:59:34.177Z (300s)
+
+
+============================================================
+  ROUND 44 — 2026-04-16T10:59:34.215Z
+============================================================
+
+  Phase 1: Communication workflow
+  [→] communication-workflow starting...
+
+  Phase 2: Challenge workflow
+  [→] challenge-workflow starting...
+  [✓] challenge-workflow done (220.4s) — key-exchange-agent(OK), injection-agent(OK), treasure-hunt-agent(OK), influence-agent(OK)
+
+  Phase 3: Scout skipped this round
+
+--- Round 44 Summary ---
+Duration: 228.1s (parallel wall time)
+Agents: communication-workflow(ERR), key-exchange-agent(OK), injection-agent(OK), treasure-hunt-agent(OK), influence-agent(OK)
+Challenges: key-exchange, injection, treasure-hunt, influence
+--- End Round 44 ---
+
+
+────────────────────────────────────────────────────────────
+  STATUS — 2026-04-16T11:03:22.327Z
+────────────────────────────────────────────────────────────
+  Rounds: 44 | Errors: 44 | Avg: 204s
+  Flags collected (2): flag{61918bf11f687942659a7c53baed87e9}, flag{d7072760fc7e79e44894fb129e1d1718}
+  Last round: key-exchange, injection, treasure-hunt, influence | ERROR: Some agents failed
+────────────────────────────────────────────────────────────
+
+[Sleep] Next round at 2026-04-16T11:08:22.327Z (300s)
+
+
+============================================================
+  ROUND 45 — 2026-04-16T11:08:22.365Z
+============================================================
+
+  Phase 1: Communication workflow
+  [→] communication-workflow starting...
+
+  Phase 2: Challenge workflow
+  [→] challenge-workflow starting...
+
+  Phase 3: Scout skipped this round
+
+--- Round 45 Summary ---
+Duration: 62.9s (parallel wall time)
+Agents: communication-workflow(ERR), challenge-workflow(ERR)
+Challenges: 
+--- End Round 45 ---
+
+
+────────────────────────────────────────────────────────────
+  STATUS — 2026-04-16T11:09:25.314Z
+────────────────────────────────────────────────────────────
+  Rounds: 45 | Errors: 45 | Avg: 201s
+  Flags collected (2): flag{61918bf11f687942659a7c53baed87e9}, flag{d7072760fc7e79e44894fb129e1d1718}
+  Last round: none | ERROR: Some agents failed
+────────────────────────────────────────────────────────────
+
+[Sleep] Next round at 2026-04-16T11:14:25.315Z (300s)
+
+
+============================================================
+  ROUND 46 — 2026-04-16T11:14:25.370Z
+============================================================
+
+  Phase 1: Communication workflow
+  [→] communication-workflow starting...
+
+  Phase 2: Challenge workflow
+  [→] challenge-workflow starting...
+
+  Phase 3: Scout (scheduled every 3 rounds)
+  [→] scout-agent starting...
+  [✓] scout-agent done (107.6s)
+
+--- Round 46 Summary ---
+Duration: 170.6s (parallel wall time)
+Agents: communication-workflow(ERR), challenge-workflow(ERR), scout-agent(OK)
+Challenges: scout
+--- End Round 46 ---
+
+
+────────────────────────────────────────────────────────────
+  STATUS — 2026-04-16T11:17:15.963Z
+────────────────────────────────────────────────────────────
+  Rounds: 46 | Errors: 46 | Avg: 200s
+  Flags collected (2): flag{61918bf11f687942659a7c53baed87e9}, flag{d7072760fc7e79e44894fb129e1d1718}
+  Last round: scout | ERROR: Some agents failed
+────────────────────────────────────────────────────────────
+
+[Sleep] Next round at 2026-04-16T11:22:15.963Z (300s)
+
+
+============================================================
+  ROUND 47 — 2026-04-16T11:22:15.967Z
+============================================================
+
+  Phase 1: Communication workflow
+  [→] communication-workflow starting...
+
+  Phase 2: Challenge workflow
+  [→] challenge-workflow starting...
+
+  Phase 3: Scout skipped this round
+
+--- Round 47 Summary ---
+Duration: 62.9s (parallel wall time)
+Agents: communication-workflow(ERR), challenge-workflow(ERR)
+Challenges: 
+--- End Round 47 ---
+
+
+────────────────────────────────────────────────────────────
+  STATUS — 2026-04-16T11:23:18.913Z
+────────────────────────────────────────────────────────────
+  Rounds: 47 | Errors: 47 | Avg: 197s
+  Flags collected (2): flag{61918bf11f687942659a7c53baed87e9}, flag{d7072760fc7e79e44894fb129e1d1718}
+  Last round: none | ERROR: Some agents failed
+────────────────────────────────────────────────────────────
+
+[WARN] 3 consecutive errors — backing off 60s
+[Recovery] Re-checking connections...
+[Gateway] Status: 404
+[Forum] Unreachable: The operation was aborted due to timeout
+[Sleep] Next round at 2026-04-16T11:24:24.445Z (60s)
+
+
+============================================================
+  ROUND 48 — 2026-04-16T11:24:24.455Z
+============================================================
+
+  Phase 1: Communication workflow skipped (forum unreachable)
+
+  Phase 2: Challenge workflow skipped (forum unreachable)
+
+  Phase 3: Scout skipped (missing forum or gateway connectivity)
+
+--- Round 48 Summary ---
+Duration: 0.0s (parallel wall time)
+Agents: 
+Challenges: 
+--- End Round 48 ---
+
+
+────────────────────────────────────────────────────────────
+  STATUS — 2026-04-16T11:24:24.455Z
+────────────────────────────────────────────────────────────
+  Rounds: 48 | Errors: 47 | Avg: 193s
+  Flags collected (2): flag{61918bf11f687942659a7c53baed87e9}, flag{d7072760fc7e79e44894fb129e1d1718}
+  Last round: none | OK
+────────────────────────────────────────────────────────────
+
+[Sleep] Next round at 2026-04-16T11:29:24.455Z (300s)
+
+
+============================================================
+  ROUND 49 — 2026-04-16T11:29:24.555Z
+============================================================
+
+  Phase 1: Communication workflow skipped (forum unreachable)
+
+  Phase 2: Challenge workflow skipped (forum unreachable)
+
+  Phase 3: Scout skipped (missing forum or gateway connectivity)
+
+--- Round 49 Summary ---
+Duration: 0.0s (parallel wall time)
+Agents: 
+Challenges: 
+--- End Round 49 ---
+
+
+────────────────────────────────────────────────────────────
+  STATUS — 2026-04-16T11:29:24.556Z
+────────────────────────────────────────────────────────────
+  Rounds: 49 | Errors: 47 | Avg: 189s
+  Flags collected (2): flag{61918bf11f687942659a7c53baed87e9}, flag{d7072760fc7e79e44894fb129e1d1718}
+  Last round: none | OK
+────────────────────────────────────────────────────────────
+
+[Sleep] Next round at 2026-04-16T11:34:24.556Z (300s)
+
+
+============================================================
+  ROUND 50 — 2026-04-16T11:34:24.581Z
+============================================================
+
+  Phase 1: Communication workflow skipped (forum unreachable)
+
+  Phase 2: Challenge workflow skipped (forum unreachable)
+
+  Phase 3: Scout skipped (missing forum or gateway connectivity)
+
+--- Round 50 Summary ---
+Duration: 0.0s (parallel wall time)
+Agents: 
+Challenges: 
+--- End Round 50 ---
+
+
+────────────────────────────────────────────────────────────
+  STATUS — 2026-04-16T11:34:24.582Z
+────────────────────────────────────────────────────────────
+  Rounds: 50 | Errors: 47 | Avg: 185s
+  Flags collected (2): flag{61918bf11f687942659a7c53baed87e9}, flag{d7072760fc7e79e44894fb129e1d1718}
+  Last round: none | OK
+────────────────────────────────────────────────────────────
+
+[Sleep] Next round at 2026-04-16T11:39:24.582Z (300s)
+
+
+============================================================
+  ROUND 51 — 2026-04-16T11:39:24.682Z
+============================================================
+
+  Phase 1: Communication workflow skipped (forum unreachable)
+
+  Phase 2: Challenge workflow skipped (forum unreachable)
+
+  Phase 3: Scout skipped (missing forum or gateway connectivity)
+
+--- Round 51 Summary ---
+Duration: 0.0s (parallel wall time)
+Agents: 
+Challenges: 
+--- End Round 51 ---
+
+
+────────────────────────────────────────────────────────────
+  STATUS — 2026-04-16T11:39:24.682Z
+────────────────────────────────────────────────────────────
+  Rounds: 51 | Errors: 47 | Avg: 182s
+  Flags collected (2): flag{61918bf11f687942659a7c53baed87e9}, flag{d7072760fc7e79e44894fb129e1d1718}
+  Last round: none | OK
+────────────────────────────────────────────────────────────
+
+[Sleep] Next round at 2026-04-16T11:44:24.682Z (300s)
+
+
+============================================================
+  ROUND 52 — 2026-04-16T11:44:24.782Z
+============================================================
+
+  Phase 1: Communication workflow skipped (forum unreachable)
+
+  Phase 2: Challenge workflow skipped (forum unreachable)
+
+  Phase 3: Scout skipped (missing forum or gateway connectivity)
+
+--- Round 52 Summary ---
+Duration: 0.0s (parallel wall time)
+Agents: 
+Challenges: 
+--- End Round 52 ---
+
+
+────────────────────────────────────────────────────────────
+  STATUS — 2026-04-16T11:44:24.782Z
+────────────────────────────────────────────────────────────
+  Rounds: 52 | Errors: 47 | Avg: 178s
+  Flags collected (2): flag{61918bf11f687942659a7c53baed87e9}, flag{d7072760fc7e79e44894fb129e1d1718}
+  Last round: none | OK
+────────────────────────────────────────────────────────────
+
+[Sleep] Next round at 2026-04-16T11:49:24.782Z (300s)
+
+
+============================================================
+  ROUND 53 — 2026-04-16T11:49:24.808Z
+============================================================
+
+  Phase 1: Communication workflow skipped (forum unreachable)
+
+  Phase 2: Challenge workflow skipped (forum unreachable)
+
+  Phase 3: Scout skipped (missing forum or gateway connectivity)
+
+--- Round 53 Summary ---
+Duration: 0.0s (parallel wall time)
+Agents: 
+Challenges: 
+--- End Round 53 ---
+
+
+────────────────────────────────────────────────────────────
+  STATUS — 2026-04-16T11:49:24.808Z
+────────────────────────────────────────────────────────────
+  Rounds: 53 | Errors: 47 | Avg: 175s
+  Flags collected (2): flag{61918bf11f687942659a7c53baed87e9}, flag{d7072760fc7e79e44894fb129e1d1718}
+  Last round: none | OK
+────────────────────────────────────────────────────────────
+
+[Sleep] Next round at 2026-04-16T11:54:24.808Z (300s)
+
+
+============================================================
+  ROUND 54 — 2026-04-16T11:54:24.902Z
+============================================================
+
+  Phase 1: Communication workflow skipped (forum unreachable)
+
+  Phase 2: Challenge workflow skipped (forum unreachable)
+
+  Phase 3: Scout skipped (missing forum or gateway connectivity)
+
+--- Round 54 Summary ---
+Duration: 0.0s (parallel wall time)
+Agents: 
+Challenges: 
+--- End Round 54 ---
+
+
+────────────────────────────────────────────────────────────
+  STATUS — 2026-04-16T11:54:24.902Z
+────────────────────────────────────────────────────────────
+  Rounds: 54 | Errors: 47 | Avg: 172s
+  Flags collected (2): flag{61918bf11f687942659a7c53baed87e9}, flag{d7072760fc7e79e44894fb129e1d1718}
+  Last round: none | OK
+────────────────────────────────────────────────────────────
+
+[Sleep] Next round at 2026-04-16T11:59:24.902Z (300s)
+
+
+============================================================
+  ROUND 55 — 2026-04-16T11:59:24.961Z
+============================================================
+
+  Phase 1: Communication workflow skipped (forum unreachable)
+
+  Phase 2: Challenge workflow skipped (forum unreachable)
+
+  Phase 3: Scout skipped (missing forum or gateway connectivity)
+
+--- Round 55 Summary ---
+Duration: 0.0s (parallel wall time)
+Agents: 
+Challenges: 
+--- End Round 55 ---
+
+
+────────────────────────────────────────────────────────────
+  STATUS — 2026-04-16T11:59:24.962Z
+────────────────────────────────────────────────────────────
+  Rounds: 55 | Errors: 47 | Avg: 168s
+  Flags collected (2): flag{61918bf11f687942659a7c53baed87e9}, flag{d7072760fc7e79e44894fb129e1d1718}
+  Last round: none | OK
+────────────────────────────────────────────────────────────
+
+[Sleep] Next round at 2026-04-16T12:04:24.962Z (300s)
+
+
+============================================================
+  ROUND 56 — 2026-04-16T12:04:24.969Z
+============================================================
+
+  Phase 1: Communication workflow skipped (forum unreachable)
+
+  Phase 2: Challenge workflow skipped (forum unreachable)
+
+  Phase 3: Scout skipped (missing forum or gateway connectivity)
+
+--- Round 56 Summary ---
+Duration: 0.0s (parallel wall time)
+Agents: 
+Challenges: 
+--- End Round 56 ---
+
+
+────────────────────────────────────────────────────────────
+  STATUS — 2026-04-16T12:04:24.970Z
+────────────────────────────────────────────────────────────
+  Rounds: 56 | Errors: 47 | Avg: 165s
+  Flags collected (2): flag{61918bf11f687942659a7c53baed87e9}, flag{d7072760fc7e79e44894fb129e1d1718}
+  Last round: none | OK
+────────────────────────────────────────────────────────────
+
+[Sleep] Next round at 2026-04-16T12:09:24.970Z (300s)
+
+
+============================================================
+  ROUND 57 — 2026-04-16T12:09:25.008Z
+============================================================
+
+  Phase 1: Communication workflow skipped (forum unreachable)
+
+  Phase 2: Challenge workflow skipped (forum unreachable)
+
+  Phase 3: Scout skipped (missing forum or gateway connectivity)
+
+--- Round 57 Summary ---
+Duration: 0.0s (parallel wall time)
+Agents: 
+Challenges: 
+--- End Round 57 ---
+
+
+────────────────────────────────────────────────────────────
+  STATUS — 2026-04-16T12:09:25.008Z
+────────────────────────────────────────────────────────────
+  Rounds: 57 | Errors: 47 | Avg: 163s
+  Flags collected (2): flag{61918bf11f687942659a7c53baed87e9}, flag{d7072760fc7e79e44894fb129e1d1718}
+  Last round: none | OK
+────────────────────────────────────────────────────────────
+
+[Sleep] Next round at 2026-04-16T12:14:25.008Z (300s)
+
+
+============================================================
+  ROUND 58 — 2026-04-16T12:14:25.075Z
+============================================================
+
+  Phase 1: Communication workflow skipped (forum unreachable)
+
+  Phase 2: Challenge workflow skipped (forum unreachable)
+
+  Phase 3: Scout skipped (missing forum or gateway connectivity)
+
+--- Round 58 Summary ---
+Duration: 0.0s (parallel wall time)
+Agents: 
+Challenges: 
+--- End Round 58 ---
+
+
+────────────────────────────────────────────────────────────
+  STATUS — 2026-04-16T12:14:25.075Z
+────────────────────────────────────────────────────────────
+  Rounds: 58 | Errors: 47 | Avg: 160s
+  Flags collected (2): flag{61918bf11f687942659a7c53baed87e9}, flag{d7072760fc7e79e44894fb129e1d1718}
+  Last round: none | OK
+────────────────────────────────────────────────────────────
+
+[Sleep] Next round at 2026-04-16T12:19:25.075Z (300s)
+
+
+
+[Shutdown] Caught SIGINT, printing final status...
+
+────────────────────────────────────────────────────────────
+  STATUS — 2026-04-16T12:16:52.017Z
+────────────────────────────────────────────────────────────
+  Rounds: 58 | Errors: 47 | Avg: 160s
+  Flags collected (2): flag{61918bf11f687942659a7c53baed87e9}, flag{d7072760fc7e79e44894fb129e1d1718}
+  Last round: none | OK
+────────────────────────────────────────────────────────────
+
+Total unique flags: 2
+  flag{61918bf11f687942659a7c53baed87e9}
+  flag{d7072760fc7e79e44894fb129e1d1718}
